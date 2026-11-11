@@ -1,0 +1,736 @@
+fileFormatVersion: 2
+guid: 23bef27efe3e93c5f89c13a4fdffff80
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6967124314614025816
+    second: Decorations sample_0
+  - first:
+      213: 8345069533145776869
+    second: Decorations sample_1
+  - first:
+      213: -6292847477587240943
+    second: Decorations sample_2
+  - first:
+      213: 5495372953886616535
+    second: Decorations sample_3
+  - first:
+      213: 792082737276882988
+    second: Decorations sample_4
+  - first:
+      213: -3795526660497353256
+    second: Decorations sample_5
+  - first:
+      213: 3532015982518096112
+    second: Decorations sample_6
+  - first:
+      213: -6644376070288153153
+    second: Decorations sample_7
+  - first:
+      213: -5708112449035682121
+    second: Decorations sample_8
+  - first:
+      213: -1825230536608884476
+    second: Decorations sample_9
+  - first:
+      213: -1030781751491073716
+    second: Decorations sample_10
+  - first:
+      213: -7558767152115254204
+    second: Decorations sample_11
+  - first:
+      213: -1042381181119542192
+    second: Decorations sample_12
+  - first:
+      213: -1621582030131793570
+    second: Decorations sample_13
+  - first:
+      213: 6178487139329276948
+    second: Decorations sample_14
+  - first:
+      213: -7690605327131083208
+    second: Decorations sample_15
+  - first:
+      213: 4002413925213718096
+    second: Decorations sample_16
+  - first:
+      213: -5261194059708691727
+    second: Decorations sample_17
+  - first:
+      213: 2806865664654020601
+    second: Decorations sample_18
+  - first:
+      213: -7932166647958607011
+    second: Decorations sample_19
+  - first:
+      213: -488296569207760551
+    second: Decorations sample_20
+  - first:
+      213: -6857729924533714984
+    second: Decorations sample_21
+  - first:
+      213: 5534801024545492236
+    second: Decorations sample_22
+  - first:
+      213: 2363672823403008654
+    second: Decorations sample_23
+  - first:
+      213: -809516988939642539
+    second: Decorations sample_24
+  - first:
+      213: -4004912301749642873
+    second: Decorations sample_25
+  - first:
+      213: -4910681298576520022
+    second: Decorations sample_26
+  - first:
+      213: 6917255227565682302
+    second: Decorations sample_27
+  - first:
+      213: 3698555044625289251
+    second: Decorations sample_28
+  - first:
+      213: 4375102144129249803
+    second: Decorations sample_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Decorations sample_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 287
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1b179695dcf4f90800000000000000
+      internalID: -6967124314614025816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decorations sample_1
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 66
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e2c61db684afc370800000000000000
+      internalID: 8345069533145776869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decorations sample_4
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 326
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c209b1c8d0b0efa00800000000000000
+      internalID: 792082737276882988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decorations sample_6
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 295
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f05efa92dd340130800000000000000
+      internalID: 3532015982518096112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decorations sample_7
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 293
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb56e50ea2f6ac3a0800000000000000
+      internalID: -6644376070288153153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decorations sample_8
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 291
+        width: 22
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be3e3178f5b8c0b0800000000000000
+      internalID: -5708112449035682121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decorations sample_9
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 290
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4095b385f7a7ba6e0800000000000000
+      internalID: -1825230536608884476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decorations sample_10
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 289
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c496b65557de1b1f0800000000000000
+      internalID: -1030781751491073716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decorations sample_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 161
+        width: 87
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c774eb25dd91790800000000000000
+      internalID: -7558767152115254204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decorations sample_12
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 166
+        width: 66
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c41daa6d7b881f0800000000000000
+      internalID: -1042381181119542192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decorations sample_13
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 128
+        width: 61
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5176df2cbbfe79e0800000000000000
+      internalID: -1621582030131793570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decorations sample_14
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 129
+        width: 90
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c7a0571556eb550800000000000000
+      internalID: 6178487139329276948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decorations sample_15
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 130
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83eff98933b754590800000000000000
+      internalID: -7690605327131083208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decorations sample_16
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 104
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056c070624e6b8730800000000000000
+      internalID: 4002413925213718096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decorations sample_18
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 109
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff81f9537df3f620800000000000000
+      internalID: 2806865664654020601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decorations sample_19
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 108
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5be939c5784be190800000000000000
+      internalID: -7932166647958607011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decorations sample_20
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 107
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 959545f7bd83939f0800000000000000
+      internalID: -488296569207760551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decorations sample_24
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 69
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559db9a669404c4f0800000000000000
+      internalID: -809516988939642539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decorations sample_25
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 79
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789de910b71bb68c0800000000000000
+      internalID: -4004912301749642873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decorations sample_26
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 66
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac41397061c9dbb0800000000000000
+      internalID: -4910681298576520022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decorations sample_28
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 67
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3209e11a738e35330800000000000000
+      internalID: 3698555044625289251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decorations sample_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 62
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02bfd4483c77bc30800000000000000
+      internalID: 4375102144129249803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6ac0a268d2ba7a7d4aa2a88f737e1d32
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Decorations sample_0: -6967124314614025816
+      Decorations sample_1: 8345069533145776869
+      Decorations sample_10: -1030781751491073716
+      Decorations sample_11: -7558767152115254204
+      Decorations sample_12: -1042381181119542192
+      Decorations sample_13: -1621582030131793570
+      Decorations sample_14: 6178487139329276948
+      Decorations sample_15: -7690605327131083208
+      Decorations sample_16: 4002413925213718096
+      Decorations sample_17: -5261194059708691727
+      Decorations sample_18: 2806865664654020601
+      Decorations sample_19: -7932166647958607011
+      Decorations sample_2: -6292847477587240943
+      Decorations sample_20: -488296569207760551
+      Decorations sample_21: -6857729924533714984
+      Decorations sample_22: 5534801024545492236
+      Decorations sample_23: 2363672823403008654
+      Decorations sample_24: -809516988939642539
+      Decorations sample_25: -4004912301749642873
+      Decorations sample_26: -4910681298576520022
+      Decorations sample_27: 6917255227565682302
+      Decorations sample_28: 3698555044625289251
+      Decorations sample_29: 4375102144129249803
+      Decorations sample_3: 5495372953886616535
+      Decorations sample_4: 792082737276882988
+      Decorations sample_5: -3795526660497353256
+      Decorations sample_6: 3532015982518096112
+      Decorations sample_7: -6644376070288153153
+      Decorations sample_8: -5708112449035682121
+      Decorations sample_9: -1825230536608884476
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

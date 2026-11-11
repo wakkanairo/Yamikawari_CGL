@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: ea77909d1b14ec03ea822d1989d5c09e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1357908915599238235
+    second: Two-Handed Sword-Sheet-NoOutline_0
+  - first:
+      213: -4080619884903751007
+    second: Two-Handed Sword-Sheet-NoOutline_1
+  - first:
+      213: 7472548806331554965
+    second: Two-Handed Sword-Sheet-NoOutline_2
+  - first:
+      213: -2804544494744467883
+    second: Two-Handed Sword-Sheet-NoOutline_3
+  - first:
+      213: 3544655527280102985
+    second: Two-Handed Sword-Sheet-NoOutline_4
+  - first:
+      213: 1649353506509282364
+    second: Two-Handed Sword-Sheet-NoOutline_5
+  - first:
+      213: -2277598292588134668
+    second: Two-Handed Sword-Sheet-NoOutline_6
+  - first:
+      213: 9149399554245672632
+    second: Two-Handed Sword-Sheet-NoOutline_7
+  - first:
+      213: -8038074963080818846
+    second: Two-Handed Sword-Sheet-NoOutline_8
+  - first:
+      213: 3984837477166859089
+    second: Two-Handed Sword-Sheet-NoOutline_9
+  - first:
+      213: 2624382225213803529
+    second: Two-Handed Sword-Sheet-NoOutline_10
+  - first:
+      213: 6285123752140538084
+    second: Two-Handed Sword-Sheet-NoOutline_11
+  - first:
+      213: -8484395584478523884
+    second: Two-Handed Sword-Sheet-NoOutline_12
+  - first:
+      213: -905819236633795722
+    second: Two-Handed Sword-Sheet-NoOutline_13
+  - first:
+      213: -8424529466328940272
+    second: Two-Handed Sword-Sheet-NoOutline_14
+  - first:
+      213: -5317537820972590335
+    second: Two-Handed Sword-Sheet-NoOutline_15
+  - first:
+      213: 3988672084404227050
+    second: Two-Handed Sword-Sheet-NoOutline_16
+  - first:
+      213: 144228965175781469
+    second: Two-Handed Sword-Sheet-NoOutline_17
+  - first:
+      213: -6509151368091997608
+    second: Two-Handed Sword-Sheet-NoOutline_18
+  - first:
+      213: 4497051313810305250
+    second: Two-Handed Sword-Sheet-NoOutline_19
+  - first:
+      213: -6526124478797985095
+    second: Two-Handed Sword-Sheet-NoOutline_20
+  - first:
+      213: 6587642116521600907
+    second: Two-Handed Sword-Sheet-NoOutline_21
+  - first:
+      213: -4454941936889415476
+    second: Two-Handed Sword-Sheet-NoOutline_22
+  - first:
+      213: -5555499607183500660
+    second: Two-Handed Sword-Sheet-NoOutline_23
+  - first:
+      213: -7464849780725719892
+    second: Two-Handed Sword-Sheet-NoOutline_24
+  - first:
+      213: -2040603202169337359
+    second: Two-Handed Sword-Sheet-NoOutline_25
+  - first:
+      213: -2635617822895216850
+    second: Two-Handed Sword-Sheet-NoOutline_26
+  - first:
+      213: -6590635142415524896
+    second: Two-Handed Sword-Sheet-NoOutline_27
+  - first:
+      213: -410247781384613168
+    second: Two-Handed Sword-Sheet-NoOutline_28
+  - first:
+      213: 7483656082298981369
+    second: Two-Handed Sword-Sheet-NoOutline_29
+  - first:
+      213: -2769621414339436688
+    second: Two-Handed Sword-Sheet-NoOutline_30
+  - first:
+      213: -6547121389244265959
+    second: Two-Handed Sword-Sheet-NoOutline_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 12
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b54e0a7d6f248d210800000000000000
+      internalID: 1357908915599238235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_1
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 12
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a2aae0b5d9be57c0800000000000000
+      internalID: -4080619884903751007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_2
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 12
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c59205c83d3b760800000000000000
+      internalID: 7472548806331554965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_3
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 12
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5568af124a14419d0800000000000000
+      internalID: -2804544494744467883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_4
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 12
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ec7a2fb65213130800000000000000
+      internalID: 3544655527280102985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_5
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 6
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3cd788864ea3e610800000000000000
+      internalID: 1649353506509282364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_6
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 20
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fe7f3d8b685460e0800000000000000
+      internalID: -2277598292588134668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_7
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 20
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be3ee24b6239fe70800000000000000
+      internalID: 9149399554245672632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_8
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 11
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f4b9b9865037090800000000000000
+      internalID: -8038074963080818846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_9
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 12
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153c13aa29cfc4730800000000000000
+      internalID: 3984837477166859089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_10
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 12
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90cc7b0babdab6420800000000000000
+      internalID: 2624382225213803529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_11
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 12
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e005b7a0ce393750800000000000000
+      internalID: 6285123752140538084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_12
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 12
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ec34d0b2f514a80800000000000000
+      internalID: -8484395584478523884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_13
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 0
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6732ab91432ed63f0800000000000000
+      internalID: -905819236633795722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_14
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 0
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01107afd51f061b80800000000000000
+      internalID: -8424529466328940272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_15
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 0
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b593d768f4436b0800000000000000
+      internalID: -5317537820972590335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_16
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 16
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb4e6cb02c9a5730800000000000000
+      internalID: 3988672084404227050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_17
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 16
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58ef9bca77600200800000000000000
+      internalID: 144228965175781469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_18
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 18
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ae0a35159daa5a0800000000000000
+      internalID: -6509151368091997608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_19
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 18
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0fd50f75cb86e30800000000000000
+      internalID: 4497051313810305250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_20
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 18
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bac3490d5c8e65a0800000000000000
+      internalID: -6526124478797985095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_21
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 7
+        width: 41
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b872ca62a910c6b50800000000000000
+      internalID: 6587642116521600907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_22
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 7
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc837b469eddc22c0800000000000000
+      internalID: -4454941936889415476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_23
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 16
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a5104aa86e6e2b0800000000000000
+      internalID: -5555499607183500660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_24
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 16
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cacd036cca6876890800000000000000
+      internalID: -7464849780725719892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_25
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 18
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f90c2ff2325ea3e0800000000000000
+      internalID: -2040603202169337359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_26
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 18
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2764aedd876c6bd0800000000000000
+      internalID: -2635617822895216850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_27
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 18
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ebdd14b14c5984a0800000000000000
+      internalID: -6590635142415524896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_28
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 7
+        width: 41
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d29da001d18e4af0800000000000000
+      internalID: -410247781384613168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_29
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 7
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb4f968e894bd760800000000000000
+      internalID: 7483656082298981369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_30
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 7
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f9bfb6ff35099d0800000000000000
+      internalID: -2769621414339436688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Two-Handed Sword-Sheet-NoOutline_31
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 7
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91acbbcd8c3f325a0800000000000000
+      internalID: -6547121389244265959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Two-Handed Sword-Sheet-NoOutline_0: 1357908915599238235
+      Two-Handed Sword-Sheet-NoOutline_1: -4080619884903751007
+      Two-Handed Sword-Sheet-NoOutline_10: 2624382225213803529
+      Two-Handed Sword-Sheet-NoOutline_11: 6285123752140538084
+      Two-Handed Sword-Sheet-NoOutline_12: -8484395584478523884
+      Two-Handed Sword-Sheet-NoOutline_13: -905819236633795722
+      Two-Handed Sword-Sheet-NoOutline_14: -8424529466328940272
+      Two-Handed Sword-Sheet-NoOutline_15: -5317537820972590335
+      Two-Handed Sword-Sheet-NoOutline_16: 3988672084404227050
+      Two-Handed Sword-Sheet-NoOutline_17: 144228965175781469
+      Two-Handed Sword-Sheet-NoOutline_18: -6509151368091997608
+      Two-Handed Sword-Sheet-NoOutline_19: 4497051313810305250
+      Two-Handed Sword-Sheet-NoOutline_2: 7472548806331554965
+      Two-Handed Sword-Sheet-NoOutline_20: -6526124478797985095
+      Two-Handed Sword-Sheet-NoOutline_21: 6587642116521600907
+      Two-Handed Sword-Sheet-NoOutline_22: -4454941936889415476
+      Two-Handed Sword-Sheet-NoOutline_23: -5555499607183500660
+      Two-Handed Sword-Sheet-NoOutline_24: -7464849780725719892
+      Two-Handed Sword-Sheet-NoOutline_25: -2040603202169337359
+      Two-Handed Sword-Sheet-NoOutline_26: -2635617822895216850
+      Two-Handed Sword-Sheet-NoOutline_27: -6590635142415524896
+      Two-Handed Sword-Sheet-NoOutline_28: -410247781384613168
+      Two-Handed Sword-Sheet-NoOutline_29: 7483656082298981369
+      Two-Handed Sword-Sheet-NoOutline_3: -2804544494744467883
+      Two-Handed Sword-Sheet-NoOutline_30: -2769621414339436688
+      Two-Handed Sword-Sheet-NoOutline_31: -6547121389244265959
+      Two-Handed Sword-Sheet-NoOutline_4: 3544655527280102985
+      Two-Handed Sword-Sheet-NoOutline_5: 1649353506509282364
+      Two-Handed Sword-Sheet-NoOutline_6: -2277598292588134668
+      Two-Handed Sword-Sheet-NoOutline_7: 9149399554245672632
+      Two-Handed Sword-Sheet-NoOutline_8: -8038074963080818846
+      Two-Handed Sword-Sheet-NoOutline_9: 3984837477166859089
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

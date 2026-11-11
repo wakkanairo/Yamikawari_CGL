@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: 44ac3b5a39e8cd7b495b891aca998876
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5092490804681236540
+    second: Bow-Sheet-WhiteOutline_0
+  - first:
+      213: -2065744325883652869
+    second: Bow-Sheet-WhiteOutline_1
+  - first:
+      213: -3902139322067970459
+    second: Bow-Sheet-WhiteOutline_2
+  - first:
+      213: -5435981691811260883
+    second: Bow-Sheet-WhiteOutline_3
+  - first:
+      213: 3513241305597833887
+    second: Bow-Sheet-WhiteOutline_4
+  - first:
+      213: -8742696323338454979
+    second: Bow-Sheet-WhiteOutline_5
+  - first:
+      213: 137149353062812489
+    second: Bow-Sheet-WhiteOutline_6
+  - first:
+      213: 5562852478630526782
+    second: Bow-Sheet-WhiteOutline_7
+  - first:
+      213: -4605510650234974951
+    second: Bow-Sheet-WhiteOutline_8
+  - first:
+      213: 3846558181922145838
+    second: Bow-Sheet-WhiteOutline_9
+  - first:
+      213: 3303760226568550688
+    second: Bow-Sheet-WhiteOutline_10
+  - first:
+      213: -1679119671013349735
+    second: Bow-Sheet-WhiteOutline_11
+  - first:
+      213: 6825334982767233180
+    second: Bow-Sheet-WhiteOutline_12
+  - first:
+      213: -8519318540276168389
+    second: Bow-Sheet-WhiteOutline_13
+  - first:
+      213: -8247759908777834963
+    second: Bow-Sheet-WhiteOutline_14
+  - first:
+      213: 7328472334944411443
+    second: Bow-Sheet-WhiteOutline_15
+  - first:
+      213: -6295244495566451960
+    second: Bow-Sheet-WhiteOutline_16
+  - first:
+      213: -2358765376561051935
+    second: Bow-Sheet-WhiteOutline_17
+  - first:
+      213: -5968941072132027070
+    second: Bow-Sheet-WhiteOutline_18
+  - first:
+      213: -3013415782990885711
+    second: Bow-Sheet-WhiteOutline_19
+  - first:
+      213: -1739814068277408503
+    second: Bow-Sheet-WhiteOutline_20
+  - first:
+      213: 1067900181337656030
+    second: Bow-Sheet-WhiteOutline_21
+  - first:
+      213: 5880916498727115873
+    second: Bow-Sheet-WhiteOutline_22
+  - first:
+      213: 654793029720353615
+    second: Bow-Sheet-WhiteOutline_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 20
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30e7fad7692ca640800000000000000
+      internalID: 5092490804681236540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_1
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 18
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf41deafa700553e0800000000000000
+      internalID: -2065744325883652869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_2
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 17
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5661e0406f0d8d9c0800000000000000
+      internalID: -3902139322067970459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_3
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 16
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26101ec3738f84b0800000000000000
+      internalID: -5435981691811260883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_4
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 18
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92736e7a5a81c030800000000000000
+      internalID: 3513241305597833887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_5
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 21
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d383c44c304bba680800000000000000
+      internalID: -8742696323338454979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_6
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 2
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94bcb762c9047e100800000000000000
+      internalID: 137149353062812489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_7
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 3
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f7ca62bd8333d40800000000000000
+      internalID: 5562852478630526782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_8
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 4
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d4773f670f510c0800000000000000
+      internalID: -4605510650234974951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_9
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 0
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2687595948b16530800000000000000
+      internalID: 3846558181922145838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_10
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 10
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029bea70c6059dd20800000000000000
+      internalID: 3303760226568550688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_11
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 10
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996e0e93e8192b8e0800000000000000
+      internalID: -1679119671013349735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_12
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 10
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9843e0310678be50800000000000000
+      internalID: 6825334982767233180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_13
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 11
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b398076ccec45c980800000000000000
+      internalID: -8519318540276168389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_14
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 10
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26c69cbf021a8d80800000000000000
+      internalID: -8247759908777834963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_15
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 10
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f93aeb2c6f3b560800000000000000
+      internalID: 7328472334944411443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_16
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 10
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b47832c7cc2a8a0800000000000000
+      internalID: -6295244495566451960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_17
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 10
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e68695236bf34fd0800000000000000
+      internalID: -2358765376561051935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_18
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 10
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24dc45e38bf0a2da0800000000000000
+      internalID: -5968941072132027070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_19
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 11
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bcc546af423e26d0800000000000000
+      internalID: -3013415782990885711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_20
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 10
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d0915a250fad7e0800000000000000
+      internalID: -1739814068277408503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_21
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 10
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edac4349e81f1de00800000000000000
+      internalID: 1067900181337656030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_22
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 0
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c1d5ca5663d9150800000000000000
+      internalID: 5880916498727115873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow-Sheet-WhiteOutline_23
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 7
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b22e19aca461900800000000000000
+      internalID: 654793029720353615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bow-Sheet-WhiteOutline_0: 5092490804681236540
+      Bow-Sheet-WhiteOutline_1: -2065744325883652869
+      Bow-Sheet-WhiteOutline_10: 3303760226568550688
+      Bow-Sheet-WhiteOutline_11: -1679119671013349735
+      Bow-Sheet-WhiteOutline_12: 6825334982767233180
+      Bow-Sheet-WhiteOutline_13: -8519318540276168389
+      Bow-Sheet-WhiteOutline_14: -8247759908777834963
+      Bow-Sheet-WhiteOutline_15: 7328472334944411443
+      Bow-Sheet-WhiteOutline_16: -6295244495566451960
+      Bow-Sheet-WhiteOutline_17: -2358765376561051935
+      Bow-Sheet-WhiteOutline_18: -5968941072132027070
+      Bow-Sheet-WhiteOutline_19: -3013415782990885711
+      Bow-Sheet-WhiteOutline_2: -3902139322067970459
+      Bow-Sheet-WhiteOutline_20: -1739814068277408503
+      Bow-Sheet-WhiteOutline_21: 1067900181337656030
+      Bow-Sheet-WhiteOutline_22: 5880916498727115873
+      Bow-Sheet-WhiteOutline_23: 654793029720353615
+      Bow-Sheet-WhiteOutline_3: -5435981691811260883
+      Bow-Sheet-WhiteOutline_4: 3513241305597833887
+      Bow-Sheet-WhiteOutline_5: -8742696323338454979
+      Bow-Sheet-WhiteOutline_6: 137149353062812489
+      Bow-Sheet-WhiteOutline_7: 5562852478630526782
+      Bow-Sheet-WhiteOutline_8: -4605510650234974951
+      Bow-Sheet-WhiteOutline_9: 3846558181922145838
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

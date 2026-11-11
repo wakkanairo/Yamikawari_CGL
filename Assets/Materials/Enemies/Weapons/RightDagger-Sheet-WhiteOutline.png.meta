@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: 68e509952f46fd7b2925421c09dd8ec7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6597047936369795166
+    second: RightDagger-Sheet-WhiteOutline_0
+  - first:
+      213: 8092798638412502211
+    second: RightDagger-Sheet-WhiteOutline_1
+  - first:
+      213: -314535950981945430
+    second: RightDagger-Sheet-WhiteOutline_2
+  - first:
+      213: 5610564076607720914
+    second: RightDagger-Sheet-WhiteOutline_3
+  - first:
+      213: 3801161905302127116
+    second: RightDagger-Sheet-WhiteOutline_4
+  - first:
+      213: -4808674857053697609
+    second: RightDagger-Sheet-WhiteOutline_5
+  - first:
+      213: 767411882677018374
+    second: RightDagger-Sheet-WhiteOutline_6
+  - first:
+      213: -3560605632506244942
+    second: RightDagger-Sheet-WhiteOutline_7
+  - first:
+      213: -4041197642174931107
+    second: RightDagger-Sheet-WhiteOutline_8
+  - first:
+      213: -1929911689697824566
+    second: RightDagger-Sheet-WhiteOutline_9
+  - first:
+      213: -3492651862600651203
+    second: RightDagger-Sheet-WhiteOutline_10
+  - first:
+      213: 801156183974673928
+    second: RightDagger-Sheet-WhiteOutline_11
+  - first:
+      213: 3256129822468627301
+    second: RightDagger-Sheet-WhiteOutline_12
+  - first:
+      213: -2491566268099263372
+    second: RightDagger-Sheet-WhiteOutline_13
+  - first:
+      213: 4353192793316902021
+    second: RightDagger-Sheet-WhiteOutline_14
+  - first:
+      213: 2804608940727781880
+    second: RightDagger-Sheet-WhiteOutline_15
+  - first:
+      213: -3059359336132430303
+    second: RightDagger-Sheet-WhiteOutline_16
+  - first:
+      213: -3629967299570965458
+    second: RightDagger-Sheet-WhiteOutline_17
+  - first:
+      213: 7865476614976720610
+    second: RightDagger-Sheet-WhiteOutline_18
+  - first:
+      213: -4547912671593458873
+    second: RightDagger-Sheet-WhiteOutline_19
+  - first:
+      213: -3887419374243884015
+    second: RightDagger-Sheet-WhiteOutline_20
+  - first:
+      213: -1222183590400290056
+    second: RightDagger-Sheet-WhiteOutline_21
+  - first:
+      213: 5178773922927587162
+    second: RightDagger-Sheet-WhiteOutline_22
+  - first:
+      213: 807761794610309102
+    second: RightDagger-Sheet-WhiteOutline_23
+  - first:
+      213: 3557520084222570535
+    second: RightDagger-Sheet-WhiteOutline_24
+  - first:
+      213: -6090205574753379950
+    second: RightDagger-Sheet-WhiteOutline_25
+  - first:
+      213: -5734655582614197081
+    second: RightDagger-Sheet-WhiteOutline_26
+  - first:
+      213: 7946273445254339541
+    second: RightDagger-Sheet-WhiteOutline_27
+  - first:
+      213: 672871843436246398
+    second: RightDagger-Sheet-WhiteOutline_28
+  - first:
+      213: -1937810165408430873
+    second: RightDagger-Sheet-WhiteOutline_29
+  - first:
+      213: 3766790690958568881
+    second: RightDagger-Sheet-WhiteOutline_30
+  - first:
+      213: -2590632138670605914
+    second: RightDagger-Sheet-WhiteOutline_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 19
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af5472cad39274a0800000000000000
+      internalID: -6597047936369795166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 16
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c49751fb756f4070800000000000000
+      internalID: 8092798638412502211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_2
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 16
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa7a1a4183b82abf0800000000000000
+      internalID: -314535950981945430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_3
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 14
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd45c73d4abcdd40800000000000000
+      internalID: 5610564076607720914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_4
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 14
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02c74b0d9070c430800000000000000
+      internalID: 3801161905302127116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_5
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 20
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b946f8e1b7244db0800000000000000
+      internalID: -4808674857053697609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_6
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 20
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f90679a0566aa00800000000000000
+      internalID: 767411882677018374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_7
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 5
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0d539ca00369ec0800000000000000
+      internalID: -3560605632506244942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_8
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 5
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f5407d728cae7c0800000000000000
+      internalID: -4041197642174931107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_9
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 15
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0ffa71b839735e0800000000000000
+      internalID: -1929911689697824566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_10
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 22
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ee495c2ab978fc0800000000000000
+      internalID: -3492651862600651203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_11
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 22
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80efa6bfd474e1b00800000000000000
+      internalID: 801156183974673928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_12
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 22
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b5cc262d8103d20800000000000000
+      internalID: 3256129822468627301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_13
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 6
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47409971ead2c6dd0800000000000000
+      internalID: -2491566268099263372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_14
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 6
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584c17408c5a96c30800000000000000
+      internalID: 4353192793316902021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_15
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 22
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9c6fdd8f8fbe620800000000000000
+      internalID: 2804608940727781880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_16
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 22
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1263d8994e8fa85d0800000000000000
+      internalID: -3059359336132430303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_17
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 22
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24e9c239f3cf9dc0800000000000000
+      internalID: -3629967299570965458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_18
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 22
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ee44d8ee49c72d60800000000000000
+      internalID: 7865476614976720610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_19
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 22
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7439c24658192e0c0800000000000000
+      internalID: -4547912671593458873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_20
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 6
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114d831fcac1d0ac0800000000000000
+      internalID: -3887419374243884015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_21
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 6
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f211ebff7ee90fe0800000000000000
+      internalID: -1222183590400290056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_22
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 22
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5fa720d173bed740800000000000000
+      internalID: 5178773922927587162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_23
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 22
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee721ee821fb53b00800000000000000
+      internalID: 807761794610309102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_24
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 14
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72077650ba9de5130800000000000000
+      internalID: 3557520084222570535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_25
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 10
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29998bb0c4e3b7ba0800000000000000
+      internalID: -6090205574753379950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_26
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 12
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ace11191296a60b0800000000000000
+      internalID: -5734655582614197081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_27
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 12
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5db1188e895d64e60800000000000000
+      internalID: 7946273445254339541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_28
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 9
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7531676065865900800000000000000
+      internalID: 672871843436246398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_29
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 9
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e480b8ebe38b15e0800000000000000
+      internalID: -1937810165408430873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_30
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 6
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd65d51d24564430800000000000000
+      internalID: 3766790690958568881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightDagger-Sheet-WhiteOutline_31
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 6
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9f3deabc93c0cd0800000000000000
+      internalID: -2590632138670605914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RightDagger-Sheet-WhiteOutline_0: -6597047936369795166
+      RightDagger-Sheet-WhiteOutline_1: 8092798638412502211
+      RightDagger-Sheet-WhiteOutline_10: -3492651862600651203
+      RightDagger-Sheet-WhiteOutline_11: 801156183974673928
+      RightDagger-Sheet-WhiteOutline_12: 3256129822468627301
+      RightDagger-Sheet-WhiteOutline_13: -2491566268099263372
+      RightDagger-Sheet-WhiteOutline_14: 4353192793316902021
+      RightDagger-Sheet-WhiteOutline_15: 2804608940727781880
+      RightDagger-Sheet-WhiteOutline_16: -3059359336132430303
+      RightDagger-Sheet-WhiteOutline_17: -3629967299570965458
+      RightDagger-Sheet-WhiteOutline_18: 7865476614976720610
+      RightDagger-Sheet-WhiteOutline_19: -4547912671593458873
+      RightDagger-Sheet-WhiteOutline_2: -314535950981945430
+      RightDagger-Sheet-WhiteOutline_20: -3887419374243884015
+      RightDagger-Sheet-WhiteOutline_21: -1222183590400290056
+      RightDagger-Sheet-WhiteOutline_22: 5178773922927587162
+      RightDagger-Sheet-WhiteOutline_23: 807761794610309102
+      RightDagger-Sheet-WhiteOutline_24: 3557520084222570535
+      RightDagger-Sheet-WhiteOutline_25: -6090205574753379950
+      RightDagger-Sheet-WhiteOutline_26: -5734655582614197081
+      RightDagger-Sheet-WhiteOutline_27: 7946273445254339541
+      RightDagger-Sheet-WhiteOutline_28: 672871843436246398
+      RightDagger-Sheet-WhiteOutline_29: -1937810165408430873
+      RightDagger-Sheet-WhiteOutline_3: 5610564076607720914
+      RightDagger-Sheet-WhiteOutline_30: 3766790690958568881
+      RightDagger-Sheet-WhiteOutline_31: -2590632138670605914
+      RightDagger-Sheet-WhiteOutline_4: 3801161905302127116
+      RightDagger-Sheet-WhiteOutline_5: -4808674857053697609
+      RightDagger-Sheet-WhiteOutline_6: 767411882677018374
+      RightDagger-Sheet-WhiteOutline_7: -3560605632506244942
+      RightDagger-Sheet-WhiteOutline_8: -4041197642174931107
+      RightDagger-Sheet-WhiteOutline_9: -1929911689697824566
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

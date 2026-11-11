@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: 3c0ac82961f119dbfa80035c54924da9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4495965288850373563
+    second: Pike-Sheet-NoOutline_0
+  - first:
+      213: 5745515462964125456
+    second: Pike-Sheet-NoOutline_1
+  - first:
+      213: 7738411388180787287
+    second: Pike-Sheet-NoOutline_2
+  - first:
+      213: -4424120838850800150
+    second: Pike-Sheet-NoOutline_3
+  - first:
+      213: -5753987698324593224
+    second: Pike-Sheet-NoOutline_4
+  - first:
+      213: 1935774749460631342
+    second: Pike-Sheet-NoOutline_5
+  - first:
+      213: 9162550117598361021
+    second: Pike-Sheet-NoOutline_6
+  - first:
+      213: 2184867080962260825
+    second: Pike-Sheet-NoOutline_7
+  - first:
+      213: 1122413754689960888
+    second: Pike-Sheet-NoOutline_8
+  - first:
+      213: -1786196843252217737
+    second: Pike-Sheet-NoOutline_9
+  - first:
+      213: 544986493324590692
+    second: Pike-Sheet-NoOutline_10
+  - first:
+      213: -6687670294075029363
+    second: Pike-Sheet-NoOutline_11
+  - first:
+      213: 6186009890525097033
+    second: Pike-Sheet-NoOutline_12
+  - first:
+      213: 7822956047935918189
+    second: Pike-Sheet-NoOutline_13
+  - first:
+      213: 5135006552386355332
+    second: Pike-Sheet-NoOutline_14
+  - first:
+      213: -7662273900184643474
+    second: Pike-Sheet-NoOutline_15
+  - first:
+      213: 3447564986228254703
+    second: Pike-Sheet-NoOutline_16
+  - first:
+      213: -2703242128543814976
+    second: Pike-Sheet-NoOutline_17
+  - first:
+      213: 5868974163767011211
+    second: Pike-Sheet-NoOutline_18
+  - first:
+      213: 8744771376128250103
+    second: Pike-Sheet-NoOutline_19
+  - first:
+      213: -7265808340794197499
+    second: Pike-Sheet-NoOutline_20
+  - first:
+      213: 638390579383285794
+    second: Pike-Sheet-NoOutline_21
+  - first:
+      213: 7116308854346918232
+    second: Pike-Sheet-NoOutline_22
+  - first:
+      213: -1934613099973831161
+    second: Pike-Sheet-NoOutline_23
+  - first:
+      213: 3035817113247990718
+    second: Pike-Sheet-NoOutline_24
+  - first:
+      213: -8637645001138822570
+    second: Pike-Sheet-NoOutline_25
+  - first:
+      213: 1806646749676922259
+    second: Pike-Sheet-NoOutline_26
+  - first:
+      213: 5896113307088571046
+    second: Pike-Sheet-NoOutline_27
+  - first:
+      213: 1247878025891006892
+    second: Pike-Sheet-NoOutline_28
+  - first:
+      213: 6391224932344350111
+    second: Pike-Sheet-NoOutline_29
+  - first:
+      213: 5920122851351857289
+    second: Pike-Sheet-NoOutline_30
+  - first:
+      213: -1996388968036662235
+    second: Pike-Sheet-NoOutline_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 13
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbbb96c0c90e46e30800000000000000
+      internalID: 4495965288850373563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_1
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 8
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f9d7d5fdb2cbf40800000000000000
+      internalID: 5745515462964125456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_2
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 6
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7507a5e582c546b60800000000000000
+      internalID: 7738411388180787287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_3
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 6
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae515ec798d5a92c0800000000000000
+      internalID: -4424120838850800150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_4
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 6
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5256f9caab520b0800000000000000
+      internalID: -5753987698324593224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_5
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 9
+        width: 7
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f85c2e0e04dda10800000000000000
+      internalID: 1935774749460631342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_6
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 18
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5f92469cae72f70800000000000000
+      internalID: 9162550117598361021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_7
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 18
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f3332c805325e10800000000000000
+      internalID: 2184867080962260825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_8
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 5
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bbbe43fc5d939f00800000000000000
+      internalID: 1122413754689960888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_9
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 10
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778070b4f672637e0800000000000000
+      internalID: -1786196843252217737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_10
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 12
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e7ff5045e209700800000000000000
+      internalID: 544986493324590692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_11
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 12
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88c9b2ec4f9033a0800000000000000
+      internalID: -6687670294075029363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_12
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 12
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c2dc5783f19d550800000000000000
+      internalID: 6186009890525097033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_13
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 0
+        width: 7
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60d6bae319b09c60800000000000000
+      internalID: 7822956047935918189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_14
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 0
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480ca42c045334740800000000000000
+      internalID: 5135006552386355332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_15
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 0
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e685fb7fb722aa590800000000000000
+      internalID: -7662273900184643474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_16
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 11
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe7a538c61638df20800000000000000
+      internalID: 3447564986228254703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_17
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 11
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca66424b972c7ad0800000000000000
+      internalID: -2703242128543814976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_18
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 11
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b87274328e8c27150800000000000000
+      internalID: 5868974163767011211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_19
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 11
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0d02c1c3bab5970800000000000000
+      internalID: 8744771376128250103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_20
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 11
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a34e85fc9aa2b90800000000000000
+      internalID: -7265808340794197499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_21
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 11
+        width: 31
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228b81089d40cd800800000000000000
+      internalID: 638390579383285794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_22
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 11
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859a05ff23532c260800000000000000
+      internalID: 7116308854346918232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_23
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 11
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7061e36b2afd625e0800000000000000
+      internalID: -1934613099973831161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_24
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 11
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3c23e7493612a20800000000000000
+      internalID: 3035817113247990718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_25
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 11
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652213bb2abe02880800000000000000
+      internalID: -8637645001138822570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_26
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 11
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3956b1595af721910800000000000000
+      internalID: 1806646749676922259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_27
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 11
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aac77850d333d150800000000000000
+      internalID: 5896113307088571046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_28
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 11
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca9cf38f37a515110800000000000000
+      internalID: 1247878025891006892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_29
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 11
+        width: 31
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f95410cb63132b850800000000000000
+      internalID: 6391224932344350111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_30
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 11
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988008dfd50882250800000000000000
+      internalID: 5920122851351857289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike-Sheet-NoOutline_31
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 11
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5248aa69fc66b44e0800000000000000
+      internalID: -1996388968036662235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pike-Sheet-NoOutline_0: 4495965288850373563
+      Pike-Sheet-NoOutline_1: 5745515462964125456
+      Pike-Sheet-NoOutline_10: 544986493324590692
+      Pike-Sheet-NoOutline_11: -6687670294075029363
+      Pike-Sheet-NoOutline_12: 6186009890525097033
+      Pike-Sheet-NoOutline_13: 7822956047935918189
+      Pike-Sheet-NoOutline_14: 5135006552386355332
+      Pike-Sheet-NoOutline_15: -7662273900184643474
+      Pike-Sheet-NoOutline_16: 3447564986228254703
+      Pike-Sheet-NoOutline_17: -2703242128543814976
+      Pike-Sheet-NoOutline_18: 5868974163767011211
+      Pike-Sheet-NoOutline_19: 8744771376128250103
+      Pike-Sheet-NoOutline_2: 7738411388180787287
+      Pike-Sheet-NoOutline_20: -7265808340794197499
+      Pike-Sheet-NoOutline_21: 638390579383285794
+      Pike-Sheet-NoOutline_22: 7116308854346918232
+      Pike-Sheet-NoOutline_23: -1934613099973831161
+      Pike-Sheet-NoOutline_24: 3035817113247990718
+      Pike-Sheet-NoOutline_25: -8637645001138822570
+      Pike-Sheet-NoOutline_26: 1806646749676922259
+      Pike-Sheet-NoOutline_27: 5896113307088571046
+      Pike-Sheet-NoOutline_28: 1247878025891006892
+      Pike-Sheet-NoOutline_29: 6391224932344350111
+      Pike-Sheet-NoOutline_3: -4424120838850800150
+      Pike-Sheet-NoOutline_30: 5920122851351857289
+      Pike-Sheet-NoOutline_31: -1996388968036662235
+      Pike-Sheet-NoOutline_4: -5753987698324593224
+      Pike-Sheet-NoOutline_5: 1935774749460631342
+      Pike-Sheet-NoOutline_6: 9162550117598361021
+      Pike-Sheet-NoOutline_7: 2184867080962260825
+      Pike-Sheet-NoOutline_8: 1122413754689960888
+      Pike-Sheet-NoOutline_9: -1786196843252217737
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

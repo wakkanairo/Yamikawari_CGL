@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: e60c34a3a6dcdebd0a74be6d8940027c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2207598393850264694
+    second: Sword-Sheet-WhiteOutline_0
+  - first:
+      213: 3793928776115926592
+    second: Sword-Sheet-WhiteOutline_1
+  - first:
+      213: -227850541930411198
+    second: Sword-Sheet-WhiteOutline_2
+  - first:
+      213: -7130992328009685052
+    second: Sword-Sheet-WhiteOutline_3
+  - first:
+      213: -725030237890564966
+    second: Sword-Sheet-WhiteOutline_4
+  - first:
+      213: -6413309014054397123
+    second: Sword-Sheet-WhiteOutline_5
+  - first:
+      213: 4179499229742044918
+    second: Sword-Sheet-WhiteOutline_6
+  - first:
+      213: -9058585922299146683
+    second: Sword-Sheet-WhiteOutline_7
+  - first:
+      213: 8844570659134571072
+    second: Sword-Sheet-WhiteOutline_8
+  - first:
+      213: 3039753696376903013
+    second: Sword-Sheet-WhiteOutline_9
+  - first:
+      213: -92420407201154303
+    second: Sword-Sheet-WhiteOutline_10
+  - first:
+      213: 6938622982934106732
+    second: Sword-Sheet-WhiteOutline_11
+  - first:
+      213: 8697067711627579556
+    second: Sword-Sheet-WhiteOutline_12
+  - first:
+      213: 5786629665724629844
+    second: Sword-Sheet-WhiteOutline_13
+  - first:
+      213: -2965909609072420569
+    second: Sword-Sheet-WhiteOutline_14
+  - first:
+      213: 2818779614034333755
+    second: Sword-Sheet-WhiteOutline_15
+  - first:
+      213: 494859357906865308
+    second: Sword-Sheet-WhiteOutline_16
+  - first:
+      213: -675103288962877081
+    second: Sword-Sheet-WhiteOutline_17
+  - first:
+      213: -6566853464313304425
+    second: Sword-Sheet-WhiteOutline_18
+  - first:
+      213: -648073997031981584
+    second: Sword-Sheet-WhiteOutline_19
+  - first:
+      213: 822429597111468837
+    second: Sword-Sheet-WhiteOutline_20
+  - first:
+      213: -4990405027868238986
+    second: Sword-Sheet-WhiteOutline_21
+  - first:
+      213: 3143442930568008234
+    second: Sword-Sheet-WhiteOutline_22
+  - first:
+      213: 7813309287918334261
+    second: Sword-Sheet-WhiteOutline_23
+  - first:
+      213: -2251217700615285257
+    second: Sword-Sheet-WhiteOutline_24
+  - first:
+      213: 6558704844653819323
+    second: Sword-Sheet-WhiteOutline_25
+  - first:
+      213: 7566260956727678389
+    second: Sword-Sheet-WhiteOutline_26
+  - first:
+      213: -1367476470258142060
+    second: Sword-Sheet-WhiteOutline_27
+  - first:
+      213: -1225216351507602527
+    second: Sword-Sheet-WhiteOutline_28
+  - first:
+      213: 9104336142987347536
+    second: Sword-Sheet-WhiteOutline_29
+  - first:
+      213: -7092718005177182404
+    second: Sword-Sheet-WhiteOutline_30
+  - first:
+      213: -4979589441568289111
+    second: Sword-Sheet-WhiteOutline_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 14
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8305d705f80d51e0800000000000000
+      internalID: -2207598393850264694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_1
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 14
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046b58bee1eb6a430800000000000000
+      internalID: 3793928776115926592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_2
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 10
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b8b5aa32386dcf0800000000000000
+      internalID: -227850541930411198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_3
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 10
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c762f06240a90d90800000000000000
+      internalID: -7130992328009685052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_4
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 10
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9cad1b07dc20f5f0800000000000000
+      internalID: -725030237890564966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_5
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 11
+        width: 8
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b1a7e4e695ff6a0800000000000000
+      internalID: -6413309014054397123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_6
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 19
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f61bcfc760900a30800000000000000
+      internalID: 4179499229742044918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_7
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 23
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e410e1910794280800000000000000
+      internalID: -9058585922299146683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_8
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 14
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0420f88672a3eba70800000000000000
+      internalID: 8844570659134571072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_9
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 9
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565d93da1ef5f2a20800000000000000
+      internalID: 3039753696376903013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_10
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 13
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b37ca1128a7bef0800000000000000
+      internalID: -92420407201154303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_11
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 13
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c62162037d0fa4060800000000000000
+      internalID: 6938622982934106732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_12
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 13
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0d413310132b870800000000000000
+      internalID: 8697067711627579556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_13
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 0
+        width: 8
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4530148a50d3e4050800000000000000
+      internalID: 5786629665724629844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_14
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 15
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7291253bce8f6d6d0800000000000000
+      internalID: -2965909609072420569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_15
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 15
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3011aadf115e1720800000000000000
+      internalID: 2818779614034333755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_16
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 0
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c01d1d6f71ed600800000000000000
+      internalID: 494859357906865308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_17
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 0
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7697ba2b22d81a6f0800000000000000
+      internalID: -675103288962877081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_18
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 13
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79aef8f1199ddd4a0800000000000000
+      internalID: -6566853464313304425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_19
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 12
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fdbdb222249107f0800000000000000
+      internalID: -648073997031981584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_20
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 12
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523c8947c5bd96b00800000000000000
+      internalID: 822429597111468837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_21
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 12
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b179441158ebab0800000000000000
+      internalID: -4990405027868238986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_22
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 12
+        width: 31
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a221830d0b0cf9b20800000000000000
+      internalID: 3143442930568008234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_23
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 12
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531f1a296637e6c60800000000000000
+      internalID: 7813309287918334261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_24
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 12
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f511c2cd6112c0e0800000000000000
+      internalID: -2251217700615285257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_25
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 13
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb579348e43350b50800000000000000
+      internalID: 6558704844653819323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_26
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 12
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b519ab9042c00960800000000000000
+      internalID: 7566260956727678389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_27
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 12
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494fe8f356fb50de0800000000000000
+      internalID: -1367476470258142060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_28
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 12
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3a36348382ffee0800000000000000
+      internalID: -1225216351507602527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_29
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 12
+        width: 31
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056c2863c79195e70800000000000000
+      internalID: 9104336142987347536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_30
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 12
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3795699d8a919d90800000000000000
+      internalID: -7092718005177182404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-WhiteOutline_31
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 12
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae490039c1f4eab0800000000000000
+      internalID: -4979589441568289111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sword-Sheet-WhiteOutline_0: -2207598393850264694
+      Sword-Sheet-WhiteOutline_1: 3793928776115926592
+      Sword-Sheet-WhiteOutline_10: -92420407201154303
+      Sword-Sheet-WhiteOutline_11: 6938622982934106732
+      Sword-Sheet-WhiteOutline_12: 8697067711627579556
+      Sword-Sheet-WhiteOutline_13: 5786629665724629844
+      Sword-Sheet-WhiteOutline_14: -2965909609072420569
+      Sword-Sheet-WhiteOutline_15: 2818779614034333755
+      Sword-Sheet-WhiteOutline_16: 494859357906865308
+      Sword-Sheet-WhiteOutline_17: -675103288962877081
+      Sword-Sheet-WhiteOutline_18: -6566853464313304425
+      Sword-Sheet-WhiteOutline_19: -648073997031981584
+      Sword-Sheet-WhiteOutline_2: -227850541930411198
+      Sword-Sheet-WhiteOutline_20: 822429597111468837
+      Sword-Sheet-WhiteOutline_21: -4990405027868238986
+      Sword-Sheet-WhiteOutline_22: 3143442930568008234
+      Sword-Sheet-WhiteOutline_23: 7813309287918334261
+      Sword-Sheet-WhiteOutline_24: -2251217700615285257
+      Sword-Sheet-WhiteOutline_25: 6558704844653819323
+      Sword-Sheet-WhiteOutline_26: 7566260956727678389
+      Sword-Sheet-WhiteOutline_27: -1367476470258142060
+      Sword-Sheet-WhiteOutline_28: -1225216351507602527
+      Sword-Sheet-WhiteOutline_29: 9104336142987347536
+      Sword-Sheet-WhiteOutline_3: -7130992328009685052
+      Sword-Sheet-WhiteOutline_30: -7092718005177182404
+      Sword-Sheet-WhiteOutline_31: -4979589441568289111
+      Sword-Sheet-WhiteOutline_4: -725030237890564966
+      Sword-Sheet-WhiteOutline_5: -6413309014054397123
+      Sword-Sheet-WhiteOutline_6: 4179499229742044918
+      Sword-Sheet-WhiteOutline_7: -9058585922299146683
+      Sword-Sheet-WhiteOutline_8: 8844570659134571072
+      Sword-Sheet-WhiteOutline_9: 3039753696376903013
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

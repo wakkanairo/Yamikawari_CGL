@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: cfb6e967e71fdcad1a8cfaa182a391e6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4966535515329641891
+    second: Book-Sheet-NoOutline_0
+  - first:
+      213: -96635400968966951
+    second: Book-Sheet-NoOutline_1
+  - first:
+      213: 3830261207727795485
+    second: Book-Sheet-NoOutline_2
+  - first:
+      213: 7009956324074575135
+    second: Book-Sheet-NoOutline_3
+  - first:
+      213: -5441693593272580530
+    second: Book-Sheet-NoOutline_4
+  - first:
+      213: -3777005416055064241
+    second: Book-Sheet-NoOutline_5
+  - first:
+      213: -5609254290576795020
+    second: Book-Sheet-NoOutline_6
+  - first:
+      213: -6104780017792042942
+    second: Book-Sheet-NoOutline_7
+  - first:
+      213: -7628550343321478954
+    second: Book-Sheet-NoOutline_8
+  - first:
+      213: 6146482173911449601
+    second: Book-Sheet-NoOutline_9
+  - first:
+      213: 5180859766504193487
+    second: Book-Sheet-NoOutline_10
+  - first:
+      213: -2251246488580722273
+    second: Book-Sheet-NoOutline_11
+  - first:
+      213: 4327666567884198280
+    second: Book-Sheet-NoOutline_12
+  - first:
+      213: 708101617877817792
+    second: Book-Sheet-NoOutline_13
+  - first:
+      213: -3837067595241641277
+    second: Book-Sheet-NoOutline_14
+  - first:
+      213: 820648188567041922
+    second: Book-Sheet-NoOutline_15
+  - first:
+      213: -5852464891296584135
+    second: Book-Sheet-NoOutline_16
+  - first:
+      213: -6629692441332416554
+    second: Book-Sheet-NoOutline_17
+  - first:
+      213: -1100956059885761666
+    second: Book-Sheet-NoOutline_18
+  - first:
+      213: -7036478986288088135
+    second: Book-Sheet-NoOutline_19
+  - first:
+      213: 6992472765844908765
+    second: Book-Sheet-NoOutline_20
+  - first:
+      213: -4904456811334031462
+    second: Book-Sheet-NoOutline_21
+  - first:
+      213: 8139122086137130918
+    second: Book-Sheet-NoOutline_22
+  - first:
+      213: 5173865091234469639
+    second: Book-Sheet-NoOutline_23
+  - first:
+      213: 5105088993997850988
+    second: Book-Sheet-NoOutline_24
+  - first:
+      213: 548936974356674680
+    second: Book-Sheet-NoOutline_25
+  - first:
+      213: 8247761161883860864
+    second: Book-Sheet-NoOutline_26
+  - first:
+      213: -5931670699131593275
+    second: Book-Sheet-NoOutline_27
+  - first:
+      213: -2788937611218394477
+    second: Book-Sheet-NoOutline_28
+  - first:
+      213: 5586999573953287580
+    second: Book-Sheet-NoOutline_29
+  - first:
+      213: 3093786347460772724
+    second: Book-Sheet-NoOutline_30
+  - first:
+      213: 1938353978335892096
+    second: Book-Sheet-NoOutline_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 13
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3adb593ccbdace440800000000000000
+      internalID: 4966535515329641891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_1
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 13
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc64846d9ea8aef0800000000000000
+      internalID: -96635400968966951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_2
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 13
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1de29b5642d72530800000000000000
+      internalID: 3830261207727795485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_3
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 13
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15d77be22e584160800000000000000
+      internalID: 7009956324074575135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_4
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 13
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46087c12883b74b0800000000000000
+      internalID: -5441693593272580530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_5
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 13
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49bf45e591659bc0800000000000000
+      internalID: -3777005416055064241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_6
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 13
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a955b11fce722b0800000000000000
+      internalID: -5609254290576795020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_7
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 13
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2483a971be6774ba0800000000000000
+      internalID: -6104780017792042942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_8
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 13
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d8932b61e1f12690800000000000000
+      internalID: -7628550343321478954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_9
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 13
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1004342c8f0bc4550800000000000000
+      internalID: 6146482173911449601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_10
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 13
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd789d128c16e740800000000000000
+      internalID: 5180859766504193487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_11
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 13
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91fc4a0f37f1c0e0800000000000000
+      internalID: -2251246488580722273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_12
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 13
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881521580d5fe0c30800000000000000
+      internalID: 4327666567884198280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_13
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 13
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c99c767baea3d900800000000000000
+      internalID: 708101617877817792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_14
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 13
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3caa57e0a5fffbac0800000000000000
+      internalID: -3837067595241641277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_15
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 13
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2873b15fd27836b00800000000000000
+      internalID: 820648188567041922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_16
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 12
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e62d5603ed7cea0800000000000000
+      internalID: -5852464891296584135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_17
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 12
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dff948a9d99ef3a0800000000000000
+      internalID: -6629692441332416554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_18
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 12
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b0231fb4e98b0f0800000000000000
+      internalID: -1100956059885761666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_19
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 12
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb3cc094a7695e90800000000000000
+      internalID: -7036478986288088135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_20
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 12
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda67cdcee04a0160800000000000000
+      internalID: 6992472765844908765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_21
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 12
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a97a038d38edfebb0800000000000000
+      internalID: -4904456811334031462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_22
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 12
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af6db71a68f3f070800000000000000
+      internalID: 8139122086137130918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_23
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 12
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70713de53e24dc740800000000000000
+      internalID: 5173865091234469639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_24
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 12
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c698ff1646be8d640800000000000000
+      internalID: 5105088993997850988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_25
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 12
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8787b9015473e9700800000000000000
+      internalID: 548936974356674680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_26
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 12
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08fb956041fe57270800000000000000
+      internalID: 8247761161883860864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_27
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 12
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd1bad2de87eada0800000000000000
+      internalID: -5931670699131593275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_28
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 12
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 392e99ed404bb49d0800000000000000
+      internalID: -2788937611218394477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_29
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 12
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c959eb5e282098d40800000000000000
+      internalID: 5586999573953287580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_30
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 12
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4734a5b9a465fea20800000000000000
+      internalID: 3093786347460772724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-NoOutline_31
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 12
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0821da76caa66ea10800000000000000
+      internalID: 1938353978335892096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Book-Sheet-NoOutline_0: 4966535515329641891
+      Book-Sheet-NoOutline_1: -96635400968966951
+      Book-Sheet-NoOutline_10: 5180859766504193487
+      Book-Sheet-NoOutline_11: -2251246488580722273
+      Book-Sheet-NoOutline_12: 4327666567884198280
+      Book-Sheet-NoOutline_13: 708101617877817792
+      Book-Sheet-NoOutline_14: -3837067595241641277
+      Book-Sheet-NoOutline_15: 820648188567041922
+      Book-Sheet-NoOutline_16: -5852464891296584135
+      Book-Sheet-NoOutline_17: -6629692441332416554
+      Book-Sheet-NoOutline_18: -1100956059885761666
+      Book-Sheet-NoOutline_19: -7036478986288088135
+      Book-Sheet-NoOutline_2: 3830261207727795485
+      Book-Sheet-NoOutline_20: 6992472765844908765
+      Book-Sheet-NoOutline_21: -4904456811334031462
+      Book-Sheet-NoOutline_22: 8139122086137130918
+      Book-Sheet-NoOutline_23: 5173865091234469639
+      Book-Sheet-NoOutline_24: 5105088993997850988
+      Book-Sheet-NoOutline_25: 548936974356674680
+      Book-Sheet-NoOutline_26: 8247761161883860864
+      Book-Sheet-NoOutline_27: -5931670699131593275
+      Book-Sheet-NoOutline_28: -2788937611218394477
+      Book-Sheet-NoOutline_29: 5586999573953287580
+      Book-Sheet-NoOutline_3: 7009956324074575135
+      Book-Sheet-NoOutline_30: 3093786347460772724
+      Book-Sheet-NoOutline_31: 1938353978335892096
+      Book-Sheet-NoOutline_4: -5441693593272580530
+      Book-Sheet-NoOutline_5: -3777005416055064241
+      Book-Sheet-NoOutline_6: -5609254290576795020
+      Book-Sheet-NoOutline_7: -6104780017792042942
+      Book-Sheet-NoOutline_8: -7628550343321478954
+      Book-Sheet-NoOutline_9: 6146482173911449601
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

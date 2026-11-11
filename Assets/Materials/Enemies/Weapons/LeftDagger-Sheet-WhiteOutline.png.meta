@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: 5ad7bd0c68995a71faf79f451a7e57d5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6511529722131526996
+    second: LeftDagger-Sheet-WhiteOutline_0
+  - first:
+      213: 9172290487816911116
+    second: LeftDagger-Sheet-WhiteOutline_1
+  - first:
+      213: -6900181431425526572
+    second: LeftDagger-Sheet-WhiteOutline_2
+  - first:
+      213: 646600502667880042
+    second: LeftDagger-Sheet-WhiteOutline_3
+  - first:
+      213: -1339411912968696070
+    second: LeftDagger-Sheet-WhiteOutline_4
+  - first:
+      213: 736173368664484444
+    second: LeftDagger-Sheet-WhiteOutline_5
+  - first:
+      213: -7606082998894760809
+    second: LeftDagger-Sheet-WhiteOutline_6
+  - first:
+      213: -7398574309932187156
+    second: LeftDagger-Sheet-WhiteOutline_7
+  - first:
+      213: 4699960450399264499
+    second: LeftDagger-Sheet-WhiteOutline_8
+  - first:
+      213: -4244482807572000575
+    second: LeftDagger-Sheet-WhiteOutline_9
+  - first:
+      213: 7982085483803097707
+    second: LeftDagger-Sheet-WhiteOutline_10
+  - first:
+      213: 3102297884554967724
+    second: LeftDagger-Sheet-WhiteOutline_11
+  - first:
+      213: -4510097371710116180
+    second: LeftDagger-Sheet-WhiteOutline_12
+  - first:
+      213: 3571831146622199926
+    second: LeftDagger-Sheet-WhiteOutline_13
+  - first:
+      213: -3620042359597939137
+    second: LeftDagger-Sheet-WhiteOutline_14
+  - first:
+      213: -9157987534348824084
+    second: LeftDagger-Sheet-WhiteOutline_15
+  - first:
+      213: -4730706292577724451
+    second: LeftDagger-Sheet-WhiteOutline_16
+  - first:
+      213: 1883359311319379362
+    second: LeftDagger-Sheet-WhiteOutline_17
+  - first:
+      213: 7195700091806717559
+    second: LeftDagger-Sheet-WhiteOutline_18
+  - first:
+      213: 3884938814668163880
+    second: LeftDagger-Sheet-WhiteOutline_19
+  - first:
+      213: -7609493055492241453
+    second: LeftDagger-Sheet-WhiteOutline_20
+  - first:
+      213: -8909316758905810
+    second: LeftDagger-Sheet-WhiteOutline_21
+  - first:
+      213: -7629887006079834268
+    second: LeftDagger-Sheet-WhiteOutline_22
+  - first:
+      213: -6203173204338689080
+    second: LeftDagger-Sheet-WhiteOutline_23
+  - first:
+      213: -2796667105358520169
+    second: LeftDagger-Sheet-WhiteOutline_24
+  - first:
+      213: 8648575250887547389
+    second: LeftDagger-Sheet-WhiteOutline_25
+  - first:
+      213: 6284200097455540227
+    second: LeftDagger-Sheet-WhiteOutline_26
+  - first:
+      213: 5602995647427937984
+    second: LeftDagger-Sheet-WhiteOutline_27
+  - first:
+      213: 2685171694527529490
+    second: LeftDagger-Sheet-WhiteOutline_28
+  - first:
+      213: -2155615904898312608
+    second: LeftDagger-Sheet-WhiteOutline_29
+  - first:
+      213: -3149709678036362915
+    second: LeftDagger-Sheet-WhiteOutline_30
+  - first:
+      213: -3860796774572434435
+    second: LeftDagger-Sheet-WhiteOutline_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 19
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caac3ff973662a5a0800000000000000
+      internalID: -6511529722131526996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_1
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 18
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09750f0a958a4f70800000000000000
+      internalID: 9172290487816911116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_2
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 16
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d4922efb81ad30a0800000000000000
+      internalID: -6900181431425526572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_3
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 16
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66ab193bbf29f800800000000000000
+      internalID: 646600502667880042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_4
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 16
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe039f26f3796de0800000000000000
+      internalID: -1339411912968696070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_5
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 14
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5a695447c9673a00800000000000000
+      internalID: 736173368664484444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_6
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 14
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c6dbeafc3c17690800000000000000
+      internalID: -7606082998894760809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_7
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 5
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1492c4ddbf25990800000000000000
+      internalID: -7398574309932187156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_8
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 5
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fede60d02d993140800000000000000
+      internalID: 4699960450399264499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_9
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 15
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c01b6fef519815c0800000000000000
+      internalID: -4244482807572000575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_10
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 6
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ab2e4e47016ce60800000000000000
+      internalID: 7982085483803097707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_11
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 9
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa38544d739d0b20800000000000000
+      internalID: 3102297884554967724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_12
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 22
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caeabc0065ae861c0800000000000000
+      internalID: -4510097371710116180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_13
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 6
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678a714e081b19130800000000000000
+      internalID: 3571831146622199926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_14
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 9
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f364c4c57a603cdc0800000000000000
+      internalID: -3620042359597939137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_15
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 22
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1deadcbda48e080800000000000000
+      internalID: -9157987534348824084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_16
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 14
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd71336f0b7295eb0800000000000000
+      internalID: -4730706292577724451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_17
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 10
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2adad9fa059032a10800000000000000
+      internalID: 1883359311319379362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_18
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 11
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776926aeb134cd360800000000000000
+      internalID: 7195700091806717559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_19
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 13
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b4c66c4431ae530800000000000000
+      internalID: 3884938814668163880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_20
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 13
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d745920266a56690800000000000000
+      internalID: -7609493055492241453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_21
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 13
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2cd46b060950eff0800000000000000
+      internalID: -8909316758905810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_22
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 6
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4672e3e51323d1690800000000000000
+      internalID: -7629887006079834268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_23
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 6
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cbbb2326d6e9e9a0800000000000000
+      internalID: -6203173204338689080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_24
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 6
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790e516c51e3039d0800000000000000
+      internalID: -2796667105358520169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_25
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 6
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9136a5e59e50870800000000000000
+      internalID: 8648575250887547389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_26
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 6
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 308005a81b6f53750800000000000000
+      internalID: 6284200097455540227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_27
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 6
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6800bfad6d1cd40800000000000000
+      internalID: 5602995647427937984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_28
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 6
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2124f35fd65a34520800000000000000
+      internalID: 2685171694527529490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_29
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 6
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0669a5461c6b512e0800000000000000
+      internalID: -2155615904898312608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_30
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 6
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5958075cbbf944d0800000000000000
+      internalID: -3149709678036362915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftDagger-Sheet-WhiteOutline_31
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 6
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfbd2a5f9c1bb6ac0800000000000000
+      internalID: -3860796774572434435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LeftDagger-Sheet-WhiteOutline_0: -6511529722131526996
+      LeftDagger-Sheet-WhiteOutline_1: 9172290487816911116
+      LeftDagger-Sheet-WhiteOutline_10: 7982085483803097707
+      LeftDagger-Sheet-WhiteOutline_11: 3102297884554967724
+      LeftDagger-Sheet-WhiteOutline_12: -4510097371710116180
+      LeftDagger-Sheet-WhiteOutline_13: 3571831146622199926
+      LeftDagger-Sheet-WhiteOutline_14: -3620042359597939137
+      LeftDagger-Sheet-WhiteOutline_15: -9157987534348824084
+      LeftDagger-Sheet-WhiteOutline_16: -4730706292577724451
+      LeftDagger-Sheet-WhiteOutline_17: 1883359311319379362
+      LeftDagger-Sheet-WhiteOutline_18: 7195700091806717559
+      LeftDagger-Sheet-WhiteOutline_19: 3884938814668163880
+      LeftDagger-Sheet-WhiteOutline_2: -6900181431425526572
+      LeftDagger-Sheet-WhiteOutline_20: -7609493055492241453
+      LeftDagger-Sheet-WhiteOutline_21: -8909316758905810
+      LeftDagger-Sheet-WhiteOutline_22: -7629887006079834268
+      LeftDagger-Sheet-WhiteOutline_23: -6203173204338689080
+      LeftDagger-Sheet-WhiteOutline_24: -2796667105358520169
+      LeftDagger-Sheet-WhiteOutline_25: 8648575250887547389
+      LeftDagger-Sheet-WhiteOutline_26: 6284200097455540227
+      LeftDagger-Sheet-WhiteOutline_27: 5602995647427937984
+      LeftDagger-Sheet-WhiteOutline_28: 2685171694527529490
+      LeftDagger-Sheet-WhiteOutline_29: -2155615904898312608
+      LeftDagger-Sheet-WhiteOutline_3: 646600502667880042
+      LeftDagger-Sheet-WhiteOutline_30: -3149709678036362915
+      LeftDagger-Sheet-WhiteOutline_31: -3860796774572434435
+      LeftDagger-Sheet-WhiteOutline_4: -1339411912968696070
+      LeftDagger-Sheet-WhiteOutline_5: 736173368664484444
+      LeftDagger-Sheet-WhiteOutline_6: -7606082998894760809
+      LeftDagger-Sheet-WhiteOutline_7: -7398574309932187156
+      LeftDagger-Sheet-WhiteOutline_8: 4699960450399264499
+      LeftDagger-Sheet-WhiteOutline_9: -4244482807572000575
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

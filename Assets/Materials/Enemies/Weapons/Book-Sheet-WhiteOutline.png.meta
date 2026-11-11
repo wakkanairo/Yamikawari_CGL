@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: c9d7d5be8872eae5cb0062a3ae5b94d9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4539645659105595741
+    second: Book-Sheet-WhiteOutline_0
+  - first:
+      213: -5435363239389467406
+    second: Book-Sheet-WhiteOutline_1
+  - first:
+      213: 5896223004702314179
+    second: Book-Sheet-WhiteOutline_2
+  - first:
+      213: 6077609747650989034
+    second: Book-Sheet-WhiteOutline_3
+  - first:
+      213: -7104149648176100163
+    second: Book-Sheet-WhiteOutline_4
+  - first:
+      213: 989683840530770971
+    second: Book-Sheet-WhiteOutline_5
+  - first:
+      213: -190731575455691988
+    second: Book-Sheet-WhiteOutline_6
+  - first:
+      213: 5970542254645687511
+    second: Book-Sheet-WhiteOutline_7
+  - first:
+      213: -8001977069057063559
+    second: Book-Sheet-WhiteOutline_8
+  - first:
+      213: -6353627934684371986
+    second: Book-Sheet-WhiteOutline_9
+  - first:
+      213: -8564592913760855655
+    second: Book-Sheet-WhiteOutline_10
+  - first:
+      213: -2035725840266574417
+    second: Book-Sheet-WhiteOutline_11
+  - first:
+      213: 7416175198883145247
+    second: Book-Sheet-WhiteOutline_12
+  - first:
+      213: -2608053860106130473
+    second: Book-Sheet-WhiteOutline_13
+  - first:
+      213: -2918361675907811150
+    second: Book-Sheet-WhiteOutline_14
+  - first:
+      213: 9040443368520719706
+    second: Book-Sheet-WhiteOutline_15
+  - first:
+      213: 1094993388972540267
+    second: Book-Sheet-WhiteOutline_16
+  - first:
+      213: -3082968704099808088
+    second: Book-Sheet-WhiteOutline_17
+  - first:
+      213: 3835922671611271541
+    second: Book-Sheet-WhiteOutline_18
+  - first:
+      213: 2906704611957177754
+    second: Book-Sheet-WhiteOutline_19
+  - first:
+      213: -9048973764817718741
+    second: Book-Sheet-WhiteOutline_20
+  - first:
+      213: -4631763931059014733
+    second: Book-Sheet-WhiteOutline_21
+  - first:
+      213: 3990508616025673175
+    second: Book-Sheet-WhiteOutline_22
+  - first:
+      213: 7292950157180291677
+    second: Book-Sheet-WhiteOutline_23
+  - first:
+      213: -8488022967797645943
+    second: Book-Sheet-WhiteOutline_24
+  - first:
+      213: -4588614175745814784
+    second: Book-Sheet-WhiteOutline_25
+  - first:
+      213: -4576622684634323499
+    second: Book-Sheet-WhiteOutline_26
+  - first:
+      213: -8941763690836296158
+    second: Book-Sheet-WhiteOutline_27
+  - first:
+      213: -3279086775998330855
+    second: Book-Sheet-WhiteOutline_28
+  - first:
+      213: -2360703441996332157
+    second: Book-Sheet-WhiteOutline_29
+  - first:
+      213: -8658015537825396358
+    second: Book-Sheet-WhiteOutline_30
+  - first:
+      213: 2335912021682325118
+    second: Book-Sheet-WhiteOutline_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 12
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aeedda3350fff0c0800000000000000
+      internalID: -4539645659105595741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_1
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 12
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc69fa7ee5b194b0800000000000000
+      internalID: -5435363239389467406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_2
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 12
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce84cf459793d150800000000000000
+      internalID: 5896223004702314179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_3
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 12
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb403c6dd1085450800000000000000
+      internalID: 6077609747650989034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_4
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 12
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc4f3dc88df86d90800000000000000
+      internalID: -7104149648176100163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_5
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 12
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ce7ca95301cbd00800000000000000
+      internalID: 989683840530770971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_6
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 12
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b438584a26a5df0800000000000000
+      internalID: -190731575455691988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_7
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 12
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4bd9c1c80abd250800000000000000
+      internalID: 5970542254645687511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_8
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 12
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9754802804443f090800000000000000
+      internalID: -8001977069057063559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_9
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 12
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3a32e6e0163d7a0800000000000000
+      internalID: -6353627934684371986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_10
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 12
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999d4714f14742980800000000000000
+      internalID: -8564592913760855655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_11
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 12
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5c3de4226afb3e0800000000000000
+      internalID: -2035725840266574417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_12
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 12
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16ed710d0c8be660800000000000000
+      internalID: 7416175198883145247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_13
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 12
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dba94115d45ecbd0800000000000000
+      internalID: -2608053860106130473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_14
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 12
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b8b6659485ef77d0800000000000000
+      internalID: -2918361675907811150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_15
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 12
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d96b8685b167d70800000000000000
+      internalID: 9040443368520719706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_16
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 11
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b610c1d8fa2323f00800000000000000
+      internalID: 1094993388972540267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_17
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 11
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac0c724c481735d0800000000000000
+      internalID: -3082968704099808088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_18
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 11
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579d143a85feb3530800000000000000
+      internalID: 3835922671611271541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_19
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 11
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d72b6b170b65820800000000000000
+      internalID: 2906704611957177754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_20
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 11
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22f53eed469b6280800000000000000
+      internalID: -9048973764817718741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_21
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 11
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3b2cdae3ba8bfb0800000000000000
+      internalID: -4631763931059014733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_22
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 11
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd88539172216730800000000000000
+      internalID: 3990508616025673175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_23
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 11
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a4c5b3783c53560800000000000000
+      internalID: 7292950157180291677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_24
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 11
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d701f051c743a80800000000000000
+      internalID: -8488022967797645943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_25
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 11
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f495bf7b7f150c0800000000000000
+      internalID: -4588614175745814784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_26
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 11
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d560639ae19c70c0800000000000000
+      internalID: -4576622684634323499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_27
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 11
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e77367c4978e380800000000000000
+      internalID: -8941763690836296158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_28
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 11
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91840f853f75e72d0800000000000000
+      internalID: -3279086775998330855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_29
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 11
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38344cf1ab81d3fd0800000000000000
+      internalID: -2360703441996332157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_30
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 11
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79ca109dbc88d780800000000000000
+      internalID: -8658015537825396358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Book-Sheet-WhiteOutline_31
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 11
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7680f68b93da6020800000000000000
+      internalID: 2335912021682325118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Book-Sheet-WhiteOutline_0: -4539645659105595741
+      Book-Sheet-WhiteOutline_1: -5435363239389467406
+      Book-Sheet-WhiteOutline_10: -8564592913760855655
+      Book-Sheet-WhiteOutline_11: -2035725840266574417
+      Book-Sheet-WhiteOutline_12: 7416175198883145247
+      Book-Sheet-WhiteOutline_13: -2608053860106130473
+      Book-Sheet-WhiteOutline_14: -2918361675907811150
+      Book-Sheet-WhiteOutline_15: 9040443368520719706
+      Book-Sheet-WhiteOutline_16: 1094993388972540267
+      Book-Sheet-WhiteOutline_17: -3082968704099808088
+      Book-Sheet-WhiteOutline_18: 3835922671611271541
+      Book-Sheet-WhiteOutline_19: 2906704611957177754
+      Book-Sheet-WhiteOutline_2: 5896223004702314179
+      Book-Sheet-WhiteOutline_20: -9048973764817718741
+      Book-Sheet-WhiteOutline_21: -4631763931059014733
+      Book-Sheet-WhiteOutline_22: 3990508616025673175
+      Book-Sheet-WhiteOutline_23: 7292950157180291677
+      Book-Sheet-WhiteOutline_24: -8488022967797645943
+      Book-Sheet-WhiteOutline_25: -4588614175745814784
+      Book-Sheet-WhiteOutline_26: -4576622684634323499
+      Book-Sheet-WhiteOutline_27: -8941763690836296158
+      Book-Sheet-WhiteOutline_28: -3279086775998330855
+      Book-Sheet-WhiteOutline_29: -2360703441996332157
+      Book-Sheet-WhiteOutline_3: 6077609747650989034
+      Book-Sheet-WhiteOutline_30: -8658015537825396358
+      Book-Sheet-WhiteOutline_31: 2335912021682325118
+      Book-Sheet-WhiteOutline_4: -7104149648176100163
+      Book-Sheet-WhiteOutline_5: 989683840530770971
+      Book-Sheet-WhiteOutline_6: -190731575455691988
+      Book-Sheet-WhiteOutline_7: 5970542254645687511
+      Book-Sheet-WhiteOutline_8: -8001977069057063559
+      Book-Sheet-WhiteOutline_9: -6353627934684371986
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

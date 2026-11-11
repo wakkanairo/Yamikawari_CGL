@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: 39b78b12c579200519fedffa018b3559
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3867855876509552900
+    second: Shield-Sheet-WhiteOutline_0
+  - first:
+      213: 4746294297156678433
+    second: Shield-Sheet-WhiteOutline_1
+  - first:
+      213: -6264898286755405308
+    second: Shield-Sheet-WhiteOutline_2
+  - first:
+      213: -2458781182568985930
+    second: Shield-Sheet-WhiteOutline_3
+  - first:
+      213: 6804530045012178552
+    second: Shield-Sheet-WhiteOutline_4
+  - first:
+      213: -2656260296142509342
+    second: Shield-Sheet-WhiteOutline_5
+  - first:
+      213: -8384103592737292595
+    second: Shield-Sheet-WhiteOutline_6
+  - first:
+      213: 2253245466549013267
+    second: Shield-Sheet-WhiteOutline_7
+  - first:
+      213: 5176933731210172516
+    second: Shield-Sheet-WhiteOutline_8
+  - first:
+      213: 8054401162606531596
+    second: Shield-Sheet-WhiteOutline_9
+  - first:
+      213: 3266887781596752531
+    second: Shield-Sheet-WhiteOutline_10
+  - first:
+      213: -6521160173715633933
+    second: Shield-Sheet-WhiteOutline_11
+  - first:
+      213: -1230817433227688194
+    second: Shield-Sheet-WhiteOutline_12
+  - first:
+      213: 1327268887888595708
+    second: Shield-Sheet-WhiteOutline_13
+  - first:
+      213: -4143948615750424011
+    second: Shield-Sheet-WhiteOutline_14
+  - first:
+      213: -8583372735625371670
+    second: Shield-Sheet-WhiteOutline_15
+  - first:
+      213: -7232995417435016437
+    second: Shield-Sheet-WhiteOutline_16
+  - first:
+      213: -7929004905925566469
+    second: Shield-Sheet-WhiteOutline_17
+  - first:
+      213: 8998178202187130757
+    second: Shield-Sheet-WhiteOutline_18
+  - first:
+      213: 4897355629253304919
+    second: Shield-Sheet-WhiteOutline_19
+  - first:
+      213: 4875333483531823491
+    second: Shield-Sheet-WhiteOutline_20
+  - first:
+      213: 1832041361432919571
+    second: Shield-Sheet-WhiteOutline_21
+  - first:
+      213: -1920727936481821140
+    second: Shield-Sheet-WhiteOutline_22
+  - first:
+      213: 8685746868250007033
+    second: Shield-Sheet-WhiteOutline_23
+  - first:
+      213: 5103130657185067343
+    second: Shield-Sheet-WhiteOutline_24
+  - first:
+      213: -1919822509910389742
+    second: Shield-Sheet-WhiteOutline_25
+  - first:
+      213: -1444297833490240223
+    second: Shield-Sheet-WhiteOutline_26
+  - first:
+      213: 8744777378053847511
+    second: Shield-Sheet-WhiteOutline_27
+  - first:
+      213: 1526824443955164730
+    second: Shield-Sheet-WhiteOutline_28
+  - first:
+      213: -7167208195217337849
+    second: Shield-Sheet-WhiteOutline_29
+  - first:
+      213: -4507615557874879940
+    second: Shield-Sheet-WhiteOutline_30
+  - first:
+      213: -6793718383977624377
+    second: Shield-Sheet-WhiteOutline_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 14
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40152c94d626da530800000000000000
+      internalID: 3867855876509552900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_1
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 18
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1237c7d24893ed140800000000000000
+      internalID: 4746294297156678433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_2
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 19
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402adf7733c9e09a0800000000000000
+      internalID: -6264898286755405308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_3
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 19
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba8f88aa87a0edd0800000000000000
+      internalID: -2458781182568985930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_4
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 19
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8767c64260c8e6e50800000000000000
+      internalID: 6804530045012178552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_5
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 15
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eaa3798551132bd0800000000000000
+      internalID: -2656260296142509342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_6
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 15
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce31da043ea5ab80800000000000000
+      internalID: -8384103592737292595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_7
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 15
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31bc96940d2254f10800000000000000
+      internalID: 2253245466549013267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_8
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 8
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468158accc928d740800000000000000
+      internalID: 5176933731210172516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_9
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 5
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04d7afee2bf6cf60800000000000000
+      internalID: 8054401162606531596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_10
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 5
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a632fe021565d20800000000000000
+      internalID: 3266887781596752531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_11
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 5
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f841426f5f2085a0800000000000000
+      internalID: -6521160173715633933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_12
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 5
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef60b1dc0124beee0800000000000000
+      internalID: -1230817433227688194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_13
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 9
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa070875086b6210800000000000000
+      internalID: 1327268887888595708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_14
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 8
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a69b680bcbd76c0800000000000000
+      internalID: -4143948615750424011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_15
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aefd64e39fbb1e880800000000000000
+      internalID: -8583372735625371670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_16
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 8
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03f1c96dfc3f9b90800000000000000
+      internalID: -7232995417435016437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_17
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 9
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff1af73c0486f190800000000000000
+      internalID: -7929004905925566469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_18
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 10
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587e6078663ffdc70800000000000000
+      internalID: 8998178202187130757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_19
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 10
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752276c5ff6e6f340800000000000000
+      internalID: 4897355629253304919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_20
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 10
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3896b7ff8f9a8a340800000000000000
+      internalID: 4875333483531823491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_21
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 8
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e380269e7bc6910800000000000000
+      internalID: 1832041361432919571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_22
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 8
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ef4d34e143855e0800000000000000
+      internalID: -1920727936481821140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_23
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 8
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5d003f1c8f98870800000000000000
+      internalID: 8685746868250007033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_24
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 8
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f41fbef8b46f1d640800000000000000
+      internalID: 5103130657185067343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_25
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 9
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c0ef0599b6b55e0800000000000000
+      internalID: -1919822509910389742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_26
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 10
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12da2fcc5c2d4fbe0800000000000000
+      internalID: -1444297833490240223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_27
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 10
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d975ca81b0bb5970800000000000000
+      internalID: 8744777378053847511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_28
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 10
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36b4580ebe503510800000000000000
+      internalID: 1526824443955164730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_29
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 8
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7025dc4be16f88c90800000000000000
+      internalID: -7167208195217337849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_30
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 8
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c32f7d0588bb171c0800000000000000
+      internalID: -4507615557874879940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield-Sheet-WhiteOutline_31
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 8
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc09fadf1dd7b1a0800000000000000
+      internalID: -6793718383977624377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Shield-Sheet-WhiteOutline_0: 3867855876509552900
+      Shield-Sheet-WhiteOutline_1: 4746294297156678433
+      Shield-Sheet-WhiteOutline_10: 3266887781596752531
+      Shield-Sheet-WhiteOutline_11: -6521160173715633933
+      Shield-Sheet-WhiteOutline_12: -1230817433227688194
+      Shield-Sheet-WhiteOutline_13: 1327268887888595708
+      Shield-Sheet-WhiteOutline_14: -4143948615750424011
+      Shield-Sheet-WhiteOutline_15: -8583372735625371670
+      Shield-Sheet-WhiteOutline_16: -7232995417435016437
+      Shield-Sheet-WhiteOutline_17: -7929004905925566469
+      Shield-Sheet-WhiteOutline_18: 8998178202187130757
+      Shield-Sheet-WhiteOutline_19: 4897355629253304919
+      Shield-Sheet-WhiteOutline_2: -6264898286755405308
+      Shield-Sheet-WhiteOutline_20: 4875333483531823491
+      Shield-Sheet-WhiteOutline_21: 1832041361432919571
+      Shield-Sheet-WhiteOutline_22: -1920727936481821140
+      Shield-Sheet-WhiteOutline_23: 8685746868250007033
+      Shield-Sheet-WhiteOutline_24: 5103130657185067343
+      Shield-Sheet-WhiteOutline_25: -1919822509910389742
+      Shield-Sheet-WhiteOutline_26: -1444297833490240223
+      Shield-Sheet-WhiteOutline_27: 8744777378053847511
+      Shield-Sheet-WhiteOutline_28: 1526824443955164730
+      Shield-Sheet-WhiteOutline_29: -7167208195217337849
+      Shield-Sheet-WhiteOutline_3: -2458781182568985930
+      Shield-Sheet-WhiteOutline_30: -4507615557874879940
+      Shield-Sheet-WhiteOutline_31: -6793718383977624377
+      Shield-Sheet-WhiteOutline_4: 6804530045012178552
+      Shield-Sheet-WhiteOutline_5: -2656260296142509342
+      Shield-Sheet-WhiteOutline_6: -8384103592737292595
+      Shield-Sheet-WhiteOutline_7: 2253245466549013267
+      Shield-Sheet-WhiteOutline_8: 5176933731210172516
+      Shield-Sheet-WhiteOutline_9: 8054401162606531596
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

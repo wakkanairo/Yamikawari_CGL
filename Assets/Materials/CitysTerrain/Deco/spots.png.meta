@@ -1,0 +1,1449 @@
+fileFormatVersion: 2
+guid: 25a7665c0e72aee84a272b2831e4bad3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7661898650725834249
+    second: spots_0
+  - first:
+      213: 7504505036836145681
+    second: spots_1
+  - first:
+      213: -2676436217351516958
+    second: spots_2
+  - first:
+      213: -3946284934929196097
+    second: spots_3
+  - first:
+      213: -2069565332216722295
+    second: spots_4
+  - first:
+      213: -1752839311038074811
+    second: spots_5
+  - first:
+      213: 3488951632104299749
+    second: spots_6
+  - first:
+      213: 7119651856090444283
+    second: spots_7
+  - first:
+      213: -3570253186497728597
+    second: spots_8
+  - first:
+      213: 6426149602751396798
+    second: spots_9
+  - first:
+      213: -5216402914079761708
+    second: spots_10
+  - first:
+      213: 320887928942788405
+    second: spots_11
+  - first:
+      213: -8150977534209518000
+    second: spots_12
+  - first:
+      213: 5105924452907790912
+    second: spots_13
+  - first:
+      213: -8108870509808038259
+    second: spots_14
+  - first:
+      213: -8820584162513624258
+    second: spots_15
+  - first:
+      213: 2853833668375697948
+    second: spots_16
+  - first:
+      213: 4323302499053042532
+    second: spots_17
+  - first:
+      213: 2402657929574715546
+    second: spots_18
+  - first:
+      213: 8309352259391889344
+    second: spots_19
+  - first:
+      213: 6149029760776473163
+    second: spots_20
+  - first:
+      213: 4291962660875127546
+    second: spots_21
+  - first:
+      213: -4912456255773214438
+    second: spots_22
+  - first:
+      213: -6587200318032382883
+    second: spots_23
+  - first:
+      213: -6528634655926223843
+    second: spots_24
+  - first:
+      213: 4688950856556244758
+    second: spots_25
+  - first:
+      213: -6517580357807532426
+    second: spots_26
+  - first:
+      213: 2790578180162748926
+    second: spots_27
+  - first:
+      213: 9015691937073733859
+    second: spots_28
+  - first:
+      213: -9071114525100045123
+    second: spots_29
+  - first:
+      213: 8950586471467029175
+    second: spots_30
+  - first:
+      213: 8188659662639563648
+    second: spots_31
+  - first:
+      213: -6288960857743650810
+    second: spots_32
+  - first:
+      213: -707651405070623513
+    second: spots_33
+  - first:
+      213: -7949758152011268119
+    second: spots_34
+  - first:
+      213: 5796585450127052183
+    second: spots_35
+  - first:
+      213: -5422431538085790790
+    second: spots_36
+  - first:
+      213: 2578393557968950848
+    second: spots_37
+  - first:
+      213: 365276495747261982
+    second: spots_38
+  - first:
+      213: 7865560707394731852
+    second: spots_39
+  - first:
+      213: 3580657831718270745
+    second: spots_40
+  - first:
+      213: 4101198208130660707
+    second: spots_41
+  - first:
+      213: -5212457347275034987
+    second: spots_42
+  - first:
+      213: 6460628110679299938
+    second: spots_43
+  - first:
+      213: -8162379353109747791
+    second: spots_44
+  - first:
+      213: 7918594364494212403
+    second: spots_45
+  - first:
+      213: 1305971018680136513
+    second: spots_46
+  - first:
+      213: 8815570434433092908
+    second: spots_47
+  - first:
+      213: -2540837540448432391
+    second: spots_48
+  - first:
+      213: -5322341499176936192
+    second: spots_49
+  - first:
+      213: 7703807422330288883
+    second: spots_50
+  - first:
+      213: -2854753807195653130
+    second: spots_51
+  - first:
+      213: 6390000416484023021
+    second: spots_52
+  - first:
+      213: -2576257410186396527
+    second: spots_53
+  - first:
+      213: -2390487022048652489
+    second: spots_54
+  - first:
+      213: 5998591171015641844
+    second: spots_55
+  - first:
+      213: -7065183893105597612
+    second: spots_56
+  - first:
+      213: 4224119362000881797
+    second: spots_57
+  - first:
+      213: 5430516704354655606
+    second: spots_58
+  - first:
+      213: -1197539153363054270
+    second: spots_59
+  - first:
+      213: -6838219101250854509
+    second: spots_60
+  - first:
+      213: 3607346531588976181
+    second: spots_61
+  - first:
+      213: -3271880452086563206
+    second: spots_62
+  - first:
+      213: -4147579716504646097
+    second: spots_63
+  - first:
+      213: 8841094009972242151
+    second: spots_64
+  - first:
+      213: -6943638242779367890
+    second: spots_65
+  - first:
+      213: 5986632484686415334
+    second: spots_66
+  - first:
+      213: -3361351803582446352
+    second: spots_67
+  - first:
+      213: -254318380303760475
+    second: spots_68
+  - first:
+      213: -5839284167575852415
+    second: spots_69
+  - first:
+      213: 6640540322808569484
+    second: spots_70
+  - first:
+      213: -8998591290899454744
+    second: spots_71
+  - first:
+      213: 2701802544204031217
+    second: spots_72
+  - first:
+      213: 2863372320258627608
+    second: spots_73
+  - first:
+      213: 6453578025691996097
+    second: spots_74
+  - first:
+      213: 5430988386020979128
+    second: spots_75
+  - first:
+      213: 6262139866221828183
+    second: spots_76
+  - first:
+      213: -7415053718069889497
+    second: spots_77
+  - first:
+      213: -8357329843590642988
+    second: spots_78
+  - first:
+      213: -8678658644391025540
+    second: spots_79
+  - first:
+      213: -2959653060983988581
+    second: spots_80
+  - first:
+      213: -4611508617695295478
+    second: spots_81
+  - first:
+      213: -6569434087409373403
+    second: spots_82
+  - first:
+      213: 7892821190737195708
+    second: spots_83
+  - first:
+      213: -8047606719171564567
+    second: spots_84
+  - first:
+      213: -6479216943788922377
+    second: spots_85
+  - first:
+      213: 4973011149863521919
+    second: spots_86
+  - first:
+      213: 8007409400162719471
+    second: spots_87
+  - first:
+      213: -6580548210717257780
+    second: spots_88
+  - first:
+      213: 328596107536603954
+    second: spots_89
+  - first:
+      213: -2850329917250153862
+    second: spots_90
+  - first:
+      213: -6131594985396333256
+    second: spots_91
+  - first:
+      213: -870807842206583517
+    second: spots_92
+  - first:
+      213: -2262349406219356800
+    second: spots_93
+  - first:
+      213: -8039012182861060093
+    second: spots_94
+  - first:
+      213: -7602923680721616346
+    second: spots_95
+  - first:
+      213: 4614930771452861961
+    second: spots_96
+  - first:
+      213: -1005668180683505506
+    second: spots_97
+  - first:
+      213: 4798803718313834154
+    second: spots_98
+  - first:
+      213: 7875612269158205407
+    second: spots_99
+  - first:
+      213: 2264476397161665199
+    second: spots_100
+  - first:
+      213: 2127866744465879450
+    second: spots_101
+  - first:
+      213: 3872716739740847817
+    second: spots_102
+  - first:
+      213: -5392904170291223130
+    second: spots_103
+  - first:
+      213: -2585535712254061060
+    second: spots_104
+  - first:
+      213: -4806545784283598087
+    second: spots_105
+  - first:
+      213: 9174602929305912918
+    second: spots_106
+  - first:
+      213: 3127644957424178775
+    second: spots_107
+  - first:
+      213: 4032876688183987516
+    second: spots_108
+  - first:
+      213: 1842142690571122120
+    second: spots_109
+  - first:
+      213: -72439480432536261
+    second: spots_110
+  - first:
+      213: 1433808924797256764
+    second: spots_111
+  - first:
+      213: -2100727769603989439
+    second: spots_112
+  - first:
+      213: -4350183220448626621
+    second: spots_113
+  - first:
+      213: 7919916594167132418
+    second: spots_114
+  - first:
+      213: 8155474915031031016
+    second: spots_115
+  - first:
+      213: 939312627565585694
+    second: spots_116
+  - first:
+      213: -5739595381315756603
+    second: spots_117
+  - first:
+      213: -3699078927491540137
+    second: spots_118
+  - first:
+      213: -1892684187891031783
+    second: spots_119
+  - first:
+      213: 1963739264052369472
+    second: spots_120
+  - first:
+      213: -298476595516519226
+    second: spots_121
+  - first:
+      213: 2735913212420144751
+    second: spots_122
+  - first:
+      213: -6073380085942847772
+    second: spots_123
+  - first:
+      213: 99945546189553309
+    second: spots_124
+  - first:
+      213: -6118325600574642833
+    second: spots_125
+  - first:
+      213: 6460246329960892778
+    second: spots_126
+  - first:
+      213: -5817259143363461840
+    second: spots_127
+  - first:
+      213: 6919897426166395877
+    second: spots_128
+  - first:
+      213: 3551395189413845590
+    second: spots_129
+  - first:
+      213: -6971462423466152988
+    second: spots_130
+  - first:
+      213: 1955331769472616724
+    second: spots_131
+  - first:
+      213: -6468444669361194236
+    second: spots_132
+  - first:
+      213: -1822223583530392586
+    second: spots_133
+  - first:
+      213: -8133292025704776501
+    second: spots_134
+  - first:
+      213: 4672588905361631426
+    second: spots_135
+  - first:
+      213: 2192554598813905942
+    second: spots_136
+  - first:
+      213: 3956372219185353116
+    second: spots_137
+  - first:
+      213: 2040376901177335342
+    second: spots_138
+  - first:
+      213: 2849875478791865001
+    second: spots_139
+  - first:
+      213: -1135963218219451571
+    second: spots_140
+  - first:
+      213: 8508485268844807341
+    second: spots_141
+  - first:
+      213: 1252605702637999281
+    second: spots_142
+  - first:
+      213: 5939163464845867551
+    second: spots_143
+  - first:
+      213: -6988442785068796395
+    second: spots_144
+  - first:
+      213: -304440063967164696
+    second: spots_145
+  - first:
+      213: 1940984735239879405
+    second: spots_146
+  - first:
+      213: -82455939061058733
+    second: spots_147
+  - first:
+      213: 7476118549113631338
+    second: spots_148
+  - first:
+      213: 7300026980571739987
+    second: spots_149
+  - first:
+      213: 2064663593016096661
+    second: spots_150
+  - first:
+      213: -1286765059201169881
+    second: spots_151
+  - first:
+      213: -7063470267779083822
+    second: spots_152
+  - first:
+      213: -6493439768114647643
+    second: spots_153
+  - first:
+      213: -3667099627260256932
+    second: spots_154
+  - first:
+      213: 6190552329370793239
+    second: spots_155
+  - first:
+      213: 2218806240840198031
+    second: spots_156
+  - first:
+      213: -4966788165004846859
+    second: spots_157
+  - first:
+      213: 1997434765321519380
+    second: spots_158
+  - first:
+      213: -5939246642657720714
+    second: spots_159
+  - first:
+      213: -2192707046526147833
+    second: spots_160
+  - first:
+      213: -4207689384438729386
+    second: spots_161
+  - first:
+      213: -8464027002152343570
+    second: spots_162
+  - first:
+      213: -1014867407009060609
+    second: spots_163
+  - first:
+      213: -5701810765071199078
+    second: spots_164
+  - first:
+      213: -6388654489735238871
+    second: spots_165
+  - first:
+      213: -3840482811268112250
+    second: spots_166
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spots_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1217a85c77ba590800000000000000
+      internalID: -7661898650725834249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a8fb7029b552860800000000000000
+      internalID: 7504505036836145681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ecc5c0d0736bdad0800000000000000
+      internalID: -2676436217351516958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbbd11f82cafb39c0800000000000000
+      internalID: -3946284934929196097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c42cd9b4d6743e0800000000000000
+      internalID: -2069565332216722295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5403c3dfee9aca7e0800000000000000
+      internalID: -1752839311038074811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec981e260f3b6030800000000000000
+      internalID: 3488951632104299749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1b8be34a51ec260800000000000000
+      internalID: 7119651856090444283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bafa89494a9e37ec0800000000000000
+      internalID: -3570253186497728597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_9
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbb38934054e2950800000000000000
+      internalID: 6426149602751396798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da96f4ff2d9b97b0800000000000000
+      internalID: -5216402914079761708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_11
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f78590fd5047400800000000000000
+      internalID: 320887928942788405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_12
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056904d4e19e1ee80800000000000000
+      internalID: -8150977534209518000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_13
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042bc81dc33ebd640800000000000000
+      internalID: 5105924452907790912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_14
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e4045eb31877f80800000000000000
+      internalID: -8108870509808038259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_15
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3360f9007df69580800000000000000
+      internalID: -8820584162513624258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_16
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a5593e99ada9720800000000000000
+      internalID: 2853833668375697948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_17
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b7d9097b47ffb30800000000000000
+      internalID: 4323302499053042532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_18
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90931938a4f75120800000000000000
+      internalID: 2402657929574715546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_19
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf94a6eadfb05370800000000000000
+      internalID: 8309352259391889344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_24
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c7631ee51a565a0800000000000000
+      internalID: -6528634655926223843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_25
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f6c4ef5ff721140800000000000000
+      internalID: 4688950856556244758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_26
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67691d93237ec85a0800000000000000
+      internalID: -6517580357807532426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_27
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef18e8ad1102ab620800000000000000
+      internalID: 2790578180162748926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_28
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e022a1bc0c2e1d70800000000000000
+      internalID: 9015691937073733859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_29
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc8686766dec1280800000000000000
+      internalID: -9071114525100045123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_34
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef3a139419cca190800000000000000
+      internalID: -7949758152011268119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_35
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d450951cb917050800000000000000
+      internalID: 5796585450127052183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_36
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb7581de37afb4b0800000000000000
+      internalID: -5422431538085790790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_37
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04615e1b74b48c320800000000000000
+      internalID: 2578393557968950848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_38
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16a0dd9909b11500800000000000000
+      internalID: 365276495747261982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_39
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f78833ac5182d60800000000000000
+      internalID: 7865560707394731852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917b9c9a35d01b130800000000000000
+      internalID: 3580657831718270745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_41
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369b81d8a026ae830800000000000000
+      internalID: 4101198208130660707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_42
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59eebc0d8a1a9a7b0800000000000000
+      internalID: -5212457347275034987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3d173e8d5e4adfadeb9d1c54ea9763a9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      spots_0: -7661898650725834249
+      spots_1: 7504505036836145681
+      spots_10: -5216402914079761708
+      spots_11: 320887928942788405
+      spots_12: -8150977534209518000
+      spots_13: 5105924452907790912
+      spots_14: -8108870509808038259
+      spots_15: -8820584162513624258
+      spots_16: 2853833668375697948
+      spots_17: 4323302499053042532
+      spots_18: 2402657929574715546
+      spots_19: 8309352259391889344
+      spots_2: -2676436217351516958
+      spots_20: 6149029760776473163
+      spots_21: 4291962660875127546
+      spots_22: -4912456255773214438
+      spots_23: -6587200318032382883
+      spots_24: -6528634655926223843
+      spots_25: 4688950856556244758
+      spots_26: -6517580357807532426
+      spots_27: 2790578180162748926
+      spots_28: 9015691937073733859
+      spots_29: -9071114525100045123
+      spots_3: -3946284934929196097
+      spots_30: 8950586471467029175
+      spots_31: 8188659662639563648
+      spots_32: -6288960857743650810
+      spots_33: -707651405070623513
+      spots_34: -7949758152011268119
+      spots_35: 5796585450127052183
+      spots_36: -5422431538085790790
+      spots_37: 2578393557968950848
+      spots_38: 365276495747261982
+      spots_39: 7865560707394731852
+      spots_4: -2069565332216722295
+      spots_40: 3580657831718270745
+      spots_41: 4101198208130660707
+      spots_42: -5212457347275034987
+      spots_43: 6460628110679299938
+      spots_5: -1752839311038074811
+      spots_6: 3488951632104299749
+      spots_7: 7119651856090444283
+      spots_8: -3570253186497728597
+      spots_9: 6426149602751396798
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

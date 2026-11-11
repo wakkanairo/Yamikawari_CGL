@@ -1,0 +1,1952 @@
+fileFormatVersion: 2
+guid: a08cb86f2adf37ae8ab830fcbc1146aa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8251205126886568046
+    second: Furniture1_0
+  - first:
+      213: -3768790331897734669
+    second: Furniture1_1
+  - first:
+      213: -322220620670213524
+    second: Furniture1_2
+  - first:
+      213: 2902160368244163484
+    second: Furniture1_3
+  - first:
+      213: 5373793724251235903
+    second: Furniture1_4
+  - first:
+      213: 1994787173842853094
+    second: Furniture1_5
+  - first:
+      213: -6266429876000738474
+    second: Furniture1_6
+  - first:
+      213: -6882681081287656566
+    second: Furniture1_7
+  - first:
+      213: 3805191395050042760
+    second: Furniture1_8
+  - first:
+      213: -7919933969548477008
+    second: Furniture1_9
+  - first:
+      213: -3296341942870989307
+    second: Furniture1_10
+  - first:
+      213: 6873573264130486231
+    second: Furniture1_11
+  - first:
+      213: -4079353977563872576
+    second: Furniture1_12
+  - first:
+      213: -8244418904339812343
+    second: Furniture1_13
+  - first:
+      213: -1444772380758618011
+    second: Furniture1_14
+  - first:
+      213: -4897391154580417382
+    second: Furniture1_15
+  - first:
+      213: 8599327807617758766
+    second: Furniture1_16
+  - first:
+      213: 701967754655703518
+    second: Furniture1_17
+  - first:
+      213: 502668434569561734
+    second: Furniture1_18
+  - first:
+      213: -490176979304981761
+    second: Furniture1_19
+  - first:
+      213: 6351417117203278957
+    second: Furniture1_20
+  - first:
+      213: 8983514386980900818
+    second: Furniture1_21
+  - first:
+      213: -1437124746583349830
+    second: Furniture1_22
+  - first:
+      213: 4582711789991388649
+    second: Furniture1_23
+  - first:
+      213: -672339969889256819
+    second: Furniture1_24
+  - first:
+      213: 4631404191448449530
+    second: Furniture1_25
+  - first:
+      213: -1355507076447781539
+    second: Furniture1_26
+  - first:
+      213: -3771891623899825444
+    second: Furniture1_27
+  - first:
+      213: 9209999950884686154
+    second: Furniture1_28
+  - first:
+      213: -7673516546205549523
+    second: Furniture1_29
+  - first:
+      213: 1550495843146525536
+    second: Furniture1_30
+  - first:
+      213: -2929776771836478863
+    second: Furniture1_31
+  - first:
+      213: 5530867810099825581
+    second: Furniture1_32
+  - first:
+      213: -5124145565567530031
+    second: Furniture1_33
+  - first:
+      213: 1732536809729716209
+    second: Furniture1_34
+  - first:
+      213: -2493475164865799900
+    second: Furniture1_35
+  - first:
+      213: -7065461405904622467
+    second: Furniture1_36
+  - first:
+      213: 9117262030089537089
+    second: Furniture1_37
+  - first:
+      213: -8357633117910999712
+    second: Furniture1_38
+  - first:
+      213: -1656787820409552462
+    second: Furniture1_39
+  - first:
+      213: -7959693706477583320
+    second: Furniture1_40
+  - first:
+      213: 7917951145098126853
+    second: Furniture1_41
+  - first:
+      213: 4628789580233689479
+    second: Furniture1_42
+  - first:
+      213: 6696463890871447102
+    second: Furniture1_43
+  - first:
+      213: 2752355582697861589
+    second: Furniture1_44
+  - first:
+      213: -5760612470450480976
+    second: Furniture1_45
+  - first:
+      213: -1708837669721360688
+    second: Furniture1_46
+  - first:
+      213: -2757482001097368277
+    second: Furniture1_47
+  - first:
+      213: 4938160736722319739
+    second: Furniture1_48
+  - first:
+      213: 9025746974791951166
+    second: Furniture1_49
+  - first:
+      213: 420646015307560511
+    second: Furniture1_50
+  - first:
+      213: 9125724358241280384
+    second: Furniture1_51
+  - first:
+      213: 2631564173521413598
+    second: Furniture1_52
+  - first:
+      213: 6153946819658345592
+    second: Furniture1_53
+  - first:
+      213: 2532196820889440822
+    second: Furniture1_54
+  - first:
+      213: -4936749742497851029
+    second: Furniture1_55
+  - first:
+      213: 55166375243758961
+    second: Furniture1_56
+  - first:
+      213: 8601138327503618930
+    second: Furniture1_57
+  - first:
+      213: 2732461479556858088
+    second: Furniture1_58
+  - first:
+      213: -9008209814203443769
+    second: Furniture1_59
+  - first:
+      213: -2474663403273219311
+    second: Furniture1_60
+  - first:
+      213: -3617885538110267254
+    second: Furniture1_61
+  - first:
+      213: -7311202974261983976
+    second: Furniture1_62
+  - first:
+      213: -2470329602892749664
+    second: Furniture1_63
+  - first:
+      213: -3738990688403057476
+    second: Furniture1_64
+  - first:
+      213: -5098212873725487043
+    second: Furniture1_65
+  - first:
+      213: -7248579671256128671
+    second: Furniture1_66
+  - first:
+      213: -2662176870615280645
+    second: Furniture1_67
+  - first:
+      213: -6312258574803040355
+    second: Furniture1_68
+  - first:
+      213: -6197865368737445626
+    second: Furniture1_69
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Furniture1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 176
+        width: 82
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60b4fc985b228270800000000000000
+      internalID: 8251205126886568046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_1
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 214
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f91f4a392192bbc0800000000000000
+      internalID: -3768790331897734669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_2
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 235
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6265ad7d0e378bf0800000000000000
+      internalID: -322220620670213524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_3
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 235
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9309668a7b864820800000000000000
+      internalID: 2902160368244163484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_4
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 235
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36e73eabec839a40800000000000000
+      internalID: 5373793724251235903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_5
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 235
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec9863ad58eeab10800000000000000
+      internalID: 1994787173842853094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_6
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 155
+        width: 76
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 653b41f8a3b2909a0800000000000000
+      internalID: -6266429876000738474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_7
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 238
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b3c87c50ecb70a0800000000000000
+      internalID: -6882681081287656566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_8
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 236
+        width: 32
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885b45cb961cec430800000000000000
+      internalID: 3805191395050042760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_9
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 220
+        width: 10
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd738c240eb61290800000000000000
+      internalID: -7919933969548477008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_10
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 220
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50624fcb77a0142d0800000000000000
+      internalID: -3296341942870989307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_11
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 220
+        width: 60
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dfae1a4776d36f50800000000000000
+      internalID: 6873573264130486231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_12
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 187
+        width: 24
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c28a36bb293367c0800000000000000
+      internalID: -4079353977563872576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_13
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 219
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9007f43ffa0f59d80800000000000000
+      internalID: -8244418904339812343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_14
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 189
+        width: 50
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5605697ac2323fbe0800000000000000
+      internalID: -1444772380758618011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_15
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 214
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94181141b8f80cb0800000000000000
+      internalID: -4897391154580417382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_16
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 214
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26f1307413f65770800000000000000
+      internalID: 8599327807617758766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_17
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 214
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1280424f3edb900800000000000000
+      internalID: 701967754655703518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_18
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 214
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686025a2746d9f600800000000000000
+      internalID: 502668434569561734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_19
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 201
+        width: 60
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffad37762aa8239f0800000000000000
+      internalID: -490176979304981761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_20
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 171
+        width: 29
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6cac338734c42850800000000000000
+      internalID: 6351417117203278957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_21
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 194
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df8b9efcbadbac70800000000000000
+      internalID: 8983514386980900818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_22
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 193
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5e9fd38ae4e0ce0800000000000000
+      internalID: -1437124746583349830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_23
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 165
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e56e6eb710199f30800000000000000
+      internalID: 4582711789991388649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_24
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 189
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a347e0c5e5ba6f0800000000000000
+      internalID: -672339969889256819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_25
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 189
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af14a8ae29d064040800000000000000
+      internalID: 4631404191448449530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_26
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 105
+        width: 23
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d3dc9ee75403de0800000000000000
+      internalID: -1355507076447781539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_27
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 137
+        width: 46
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdafd2a6d8c87abc0800000000000000
+      internalID: -3771891623899825444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_28
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 171
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49c8dd982e70df70800000000000000
+      internalID: 9209999950884686154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 98
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2cf5557b51328590800000000000000
+      internalID: -7673516546205549523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_30
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 165
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06be77421c7748510800000000000000
+      internalID: 1550495843146525536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_31
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 165
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17afe737c875757d0800000000000000
+      internalID: -2929776771836478863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_32
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 169
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab84a038f691cc40800000000000000
+      internalID: 5530867810099825581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_33
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 136
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db44fac1c063e8b0800000000000000
+      internalID: -5124145565567530031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_34
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 119
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff6a309c053b0810800000000000000
+      internalID: 1732536809729716209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_35
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 149
+        width: 34
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4295aed6c85656dd0800000000000000
+      internalID: -2493475164865799900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_36
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 133
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7ca2d6294072fd90800000000000000
+      internalID: -7065461405904622467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_37
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 149
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146c4a3d285078e70800000000000000
+      internalID: 9117262030089537089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_38
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 149
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06ddfdbb5f8b30c80800000000000000
+      internalID: -8357633117910999712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_39
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 71
+        width: 71
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b18b406148e109e0800000000000000
+      internalID: -1656787820409552462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_40
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 140
+        width: 66
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 824cd780fbc798190800000000000000
+      internalID: -7959693706477583320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_41
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 136
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 506a8788d9632ed60800000000000000
+      internalID: 7917951145098126853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_42
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 133
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789cbdd4993cc3040800000000000000
+      internalID: 4628789580233689479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_43
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 133
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e6f9aed6e9eec50800000000000000
+      internalID: 6696463890871447102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 69
+        width: 82
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1f442e1d4523620800000000000000
+      internalID: 2752355582697861589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_45
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 79
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b81d1aaa713e00b0800000000000000
+      internalID: -5760612470450480976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_46
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 101
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d6b375713df848e0800000000000000
+      internalID: -1708837669721360688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_47
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 87
+        width: 10
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2dde02dab47bb9d0800000000000000
+      internalID: -2757482001097368277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_48
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 81
+        width: 10
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b797d1cc60fd78440800000000000000
+      internalID: 4938160736722319739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_49
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 73
+        width: 8
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33e7099d05e14d70800000000000000
+      internalID: 9025746974791951166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_50
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 105
+        width: 46
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36379e725f66d500800000000000000
+      internalID: 420646015307560511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_51
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 91
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081e91324f515ae70800000000000000
+      internalID: 9125724358241280384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_52
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 16
+        width: 13
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed563665ca1358420800000000000000
+      internalID: 2631564173521413598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_53
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 16
+        width: 44
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87c61680706376550800000000000000
+      internalID: 6153946819658345592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_54
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 15
+        width: 56
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6321d7aa79b242320800000000000000
+      internalID: 2532196820889440822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_55
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 87
+        width: 30
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b691a65e3442d7bb0800000000000000
+      internalID: -4936749742497851029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_56
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 94
+        width: 34
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d33f7a68df3c000800000000000000
+      internalID: 55166375243758961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_57
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 25
+        width: 28
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273c9d2fcb16d5770800000000000000
+      internalID: 8601138327503618930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_58
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 66
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0cc6b0d37abe520800000000000000
+      internalID: 2732461479556858088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_59
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 78
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5573ac6e86cf280800000000000000
+      internalID: -9008209814203443769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_60
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 76
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1139d3dfeba38add0800000000000000
+      internalID: -2474663403273219311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_61
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 78
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a802aee7540bacdc0800000000000000
+      internalID: -3617885538110267254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_62
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 25
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 815c55e91a3698a90800000000000000
+      internalID: -7311202974261983976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_63
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 13
+        width: 34
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a422758050a7bdd0800000000000000
+      internalID: -2470329602892749664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_64
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 25
+        width: 32
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb41e3767cf6c1cc0800000000000000
+      internalID: -3738990688403057476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_65
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 25
+        width: 22
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38d44027628f39b0800000000000000
+      internalID: -5098212873725487043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_66
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 25
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16329a0913fd76b90800000000000000
+      internalID: -7248579671256128671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_67
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 32
+        width: 66
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf317b1bd3c0e0bd0800000000000000
+      internalID: -2662176870615280645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_68
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 15
+        width: 26
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d97837e154a5668a0800000000000000
+      internalID: -6312258574803040355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Furniture1_69
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 4
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60985bae842ccf9a0800000000000000
+      internalID: -6197865368737445626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Furniture1_0: 8251205126886568046
+      Furniture1_1: -3768790331897734669
+      Furniture1_10: -3296341942870989307
+      Furniture1_11: 6873573264130486231
+      Furniture1_12: -4079353977563872576
+      Furniture1_13: -8244418904339812343
+      Furniture1_14: -1444772380758618011
+      Furniture1_15: -4897391154580417382
+      Furniture1_16: 8599327807617758766
+      Furniture1_17: 701967754655703518
+      Furniture1_18: 502668434569561734
+      Furniture1_19: -490176979304981761
+      Furniture1_2: -322220620670213524
+      Furniture1_20: 6351417117203278957
+      Furniture1_21: 8983514386980900818
+      Furniture1_22: -1437124746583349830
+      Furniture1_23: 4582711789991388649
+      Furniture1_24: -672339969889256819
+      Furniture1_25: 4631404191448449530
+      Furniture1_26: -1355507076447781539
+      Furniture1_27: -3771891623899825444
+      Furniture1_28: 9209999950884686154
+      Furniture1_29: -7673516546205549523
+      Furniture1_3: 2902160368244163484
+      Furniture1_30: 1550495843146525536
+      Furniture1_31: -2929776771836478863
+      Furniture1_32: 5530867810099825581
+      Furniture1_33: -5124145565567530031
+      Furniture1_34: 1732536809729716209
+      Furniture1_35: -2493475164865799900
+      Furniture1_36: -7065461405904622467
+      Furniture1_37: 9117262030089537089
+      Furniture1_38: -8357633117910999712
+      Furniture1_39: -1656787820409552462
+      Furniture1_4: 5373793724251235903
+      Furniture1_40: -7959693706477583320
+      Furniture1_41: 7917951145098126853
+      Furniture1_42: 4628789580233689479
+      Furniture1_43: 6696463890871447102
+      Furniture1_44: 2752355582697861589
+      Furniture1_45: -5760612470450480976
+      Furniture1_46: -1708837669721360688
+      Furniture1_47: -2757482001097368277
+      Furniture1_48: 4938160736722319739
+      Furniture1_49: 9025746974791951166
+      Furniture1_5: 1994787173842853094
+      Furniture1_50: 420646015307560511
+      Furniture1_51: 9125724358241280384
+      Furniture1_52: 2631564173521413598
+      Furniture1_53: 6153946819658345592
+      Furniture1_54: 2532196820889440822
+      Furniture1_55: -4936749742497851029
+      Furniture1_56: 55166375243758961
+      Furniture1_57: 8601138327503618930
+      Furniture1_58: 2732461479556858088
+      Furniture1_59: -9008209814203443769
+      Furniture1_6: -6266429876000738474
+      Furniture1_60: -2474663403273219311
+      Furniture1_61: -3617885538110267254
+      Furniture1_62: -7311202974261983976
+      Furniture1_63: -2470329602892749664
+      Furniture1_64: -3738990688403057476
+      Furniture1_65: -5098212873725487043
+      Furniture1_66: -7248579671256128671
+      Furniture1_67: -2662176870615280645
+      Furniture1_68: -6312258574803040355
+      Furniture1_69: -6197865368737445626
+      Furniture1_7: -6882681081287656566
+      Furniture1_8: 3805191395050042760
+      Furniture1_9: -7919933969548477008
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

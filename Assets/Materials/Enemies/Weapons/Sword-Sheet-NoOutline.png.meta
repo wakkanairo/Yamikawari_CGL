@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: 4846215a90d0729dda2f89ac623b34c0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -959164988960320231
+    second: Sword-Sheet-NoOutline_0
+  - first:
+      213: -8910774502387594342
+    second: Sword-Sheet-NoOutline_1
+  - first:
+      213: 5032653162280727953
+    second: Sword-Sheet-NoOutline_2
+  - first:
+      213: 8258768478509576250
+    second: Sword-Sheet-NoOutline_3
+  - first:
+      213: 445184755239789332
+    second: Sword-Sheet-NoOutline_4
+  - first:
+      213: -5023882497779891097
+    second: Sword-Sheet-NoOutline_5
+  - first:
+      213: -7597485926790682960
+    second: Sword-Sheet-NoOutline_6
+  - first:
+      213: 9102328402330774032
+    second: Sword-Sheet-NoOutline_7
+  - first:
+      213: 2333864419170481985
+    second: Sword-Sheet-NoOutline_8
+  - first:
+      213: 635904222426376047
+    second: Sword-Sheet-NoOutline_9
+  - first:
+      213: 3101283095941737536
+    second: Sword-Sheet-NoOutline_10
+  - first:
+      213: -3784200638546570618
+    second: Sword-Sheet-NoOutline_11
+  - first:
+      213: 4514685235807013286
+    second: Sword-Sheet-NoOutline_12
+  - first:
+      213: 3051142464460978988
+    second: Sword-Sheet-NoOutline_13
+  - first:
+      213: 2155438262304497866
+    second: Sword-Sheet-NoOutline_14
+  - first:
+      213: -7872635603673537127
+    second: Sword-Sheet-NoOutline_15
+  - first:
+      213: 6259803154873143448
+    second: Sword-Sheet-NoOutline_16
+  - first:
+      213: 4459722276390649723
+    second: Sword-Sheet-NoOutline_17
+  - first:
+      213: 9067673594776640890
+    second: Sword-Sheet-NoOutline_18
+  - first:
+      213: 3646364099957055937
+    second: Sword-Sheet-NoOutline_19
+  - first:
+      213: -1555295239458523064
+    second: Sword-Sheet-NoOutline_20
+  - first:
+      213: 6319057032803284824
+    second: Sword-Sheet-NoOutline_21
+  - first:
+      213: 3139391893917928615
+    second: Sword-Sheet-NoOutline_22
+  - first:
+      213: 5951456698225232595
+    second: Sword-Sheet-NoOutline_23
+  - first:
+      213: 3699791376369617824
+    second: Sword-Sheet-NoOutline_24
+  - first:
+      213: 5206072174993722413
+    second: Sword-Sheet-NoOutline_25
+  - first:
+      213: 2617479148850098160
+    second: Sword-Sheet-NoOutline_26
+  - first:
+      213: -1354217716226613703
+    second: Sword-Sheet-NoOutline_27
+  - first:
+      213: 7119860349596502930
+    second: Sword-Sheet-NoOutline_28
+  - first:
+      213: 1257493393286112251
+    second: Sword-Sheet-NoOutline_29
+  - first:
+      213: 5840163525838677203
+    second: Sword-Sheet-NoOutline_30
+  - first:
+      213: 8620566534376218909
+    second: Sword-Sheet-NoOutline_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 15
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9155700468c50b2f0800000000000000
+      internalID: -959164988960320231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_1
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 15
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b44972dc1965480800000000000000
+      internalID: -8910774502387594342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_2
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 11
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1953d7f036397d540800000000000000
+      internalID: 5032653162280727953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_3
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 11
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30b1c3ac2a0d9270800000000000000
+      internalID: 8258768478509576250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_4
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 11
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413ac7b1d2d9d2600800000000000000
+      internalID: 445184755239789332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_5
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 12
+        width: 6
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76407866c75974ab0800000000000000
+      internalID: -5023882497779891097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_6
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 20
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6ac938dce409690800000000000000
+      internalID: -7597485926790682960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_7
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 24
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01aefd9a477f15e70800000000000000
+      internalID: 9102328402330774032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_8
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 15
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147749ae25d836020800000000000000
+      internalID: 2333864419170481985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_9
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 10
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6725e8658f23d800800000000000000
+      internalID: 635904222426376047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_10
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 14
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ce7816b88f90b20800000000000000
+      internalID: 3101283095941737536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_11
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 14
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68210ac9191db7bc0800000000000000
+      internalID: -3784200638546570618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_12
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 14
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a94af85d4267ae30800000000000000
+      internalID: 4514685235807013286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_13
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 1
+        width: 6
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b7e41e7e5d75a20800000000000000
+      internalID: 3051142464460978988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_14
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 16
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0e1f7fda7a9ed10800000000000000
+      internalID: 2155438262304497866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_15
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 16
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99522f421a7ceb290800000000000000
+      internalID: -7872635603673537127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_16
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8905512bdc94fd650800000000000000
+      internalID: 6259803154873143448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_17
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f392128cd14ed30800000000000000
+      internalID: 4459722276390649723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_18
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 14
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7dd9d38719d6dd70800000000000000
+      internalID: 9067673594776640890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_19
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 13
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c16da364dc7a9230800000000000000
+      internalID: 3646364099957055937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_20
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 13
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848f733583b7a6ae0800000000000000
+      internalID: -1555295239458523064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_21
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 13
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8577cab34ecc1b750800000000000000
+      internalID: 6319057032803284824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_22
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 13
+        width: 29
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac08b75b4c519b20800000000000000
+      internalID: 3139391893917928615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_23
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 13
+        width: 19
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da85d9b552d79250800000000000000
+      internalID: 5951456698225232595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_24
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 13
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab809b87ac485330800000000000000
+      internalID: 3699791376369617824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_25
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 14
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ccb896f0faf3840800000000000000
+      internalID: 5206072174993722413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_26
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 13
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ffa33afa67235420800000000000000
+      internalID: 2617479148850098160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_27
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 13
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e95cb792ad43de0800000000000000
+      internalID: -1354217716226613703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_28
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 13
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b861ce343dec260800000000000000
+      internalID: 7119860349596502930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_29
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 13
+        width: 29
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf328362493837110800000000000000
+      internalID: 1257493393286112251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_30
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 13
+        width: 19
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4aec3c8cd6c0150800000000000000
+      internalID: 5840163525838677203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword-Sheet-NoOutline_31
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 13
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d116d1cd69762a770800000000000000
+      internalID: 8620566534376218909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sword-Sheet-NoOutline_0: -959164988960320231
+      Sword-Sheet-NoOutline_1: -8910774502387594342
+      Sword-Sheet-NoOutline_10: 3101283095941737536
+      Sword-Sheet-NoOutline_11: -3784200638546570618
+      Sword-Sheet-NoOutline_12: 4514685235807013286
+      Sword-Sheet-NoOutline_13: 3051142464460978988
+      Sword-Sheet-NoOutline_14: 2155438262304497866
+      Sword-Sheet-NoOutline_15: -7872635603673537127
+      Sword-Sheet-NoOutline_16: 6259803154873143448
+      Sword-Sheet-NoOutline_17: 4459722276390649723
+      Sword-Sheet-NoOutline_18: 9067673594776640890
+      Sword-Sheet-NoOutline_19: 3646364099957055937
+      Sword-Sheet-NoOutline_2: 5032653162280727953
+      Sword-Sheet-NoOutline_20: -1555295239458523064
+      Sword-Sheet-NoOutline_21: 6319057032803284824
+      Sword-Sheet-NoOutline_22: 3139391893917928615
+      Sword-Sheet-NoOutline_23: 5951456698225232595
+      Sword-Sheet-NoOutline_24: 3699791376369617824
+      Sword-Sheet-NoOutline_25: 5206072174993722413
+      Sword-Sheet-NoOutline_26: 2617479148850098160
+      Sword-Sheet-NoOutline_27: -1354217716226613703
+      Sword-Sheet-NoOutline_28: 7119860349596502930
+      Sword-Sheet-NoOutline_29: 1257493393286112251
+      Sword-Sheet-NoOutline_3: 8258768478509576250
+      Sword-Sheet-NoOutline_30: 5840163525838677203
+      Sword-Sheet-NoOutline_31: 8620566534376218909
+      Sword-Sheet-NoOutline_4: 445184755239789332
+      Sword-Sheet-NoOutline_5: -5023882497779891097
+      Sword-Sheet-NoOutline_6: -7597485926790682960
+      Sword-Sheet-NoOutline_7: 9102328402330774032
+      Sword-Sheet-NoOutline_8: 2333864419170481985
+      Sword-Sheet-NoOutline_9: 635904222426376047
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
