@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e4216d85b5c62413bc09d35bcd212fd, type: 3}
+  m_Name: "\u0425\u0443\u0439\u0414\u043B\u044F\u0411\u0438\u0442\u044C\u044F"
+  m_EditorClassIdentifier: Assembly-CSharp::MeleeWeaponConfig
+  _damage: 10
+  _cooldown: 0.8
+  _attackRange: 1.4
+  _hitboxPrefab: {fileID: -5457951268670621356, guid: 48cdabb9d1b05f2359700c122a31c50d, type: 3}
+  _targetLayer:
+    serializedVersion: 2
+    m_Bits: 4294967295
